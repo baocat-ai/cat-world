@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Moon</title>
+<desc>A simple outline drawing of the moon.</desc>
+<defs><filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="482" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="1.4 0.45" numOctaves="2" seed="489" result="g"/><feColorMatrix in="g" type="luminanceToAlpha" result="ga"/><feComponentTransfer in="ga" result="gm"><feFuncA type="table" tableValues="1 1 0.95 0.58 0.28"/></feComponentTransfer><feComposite in="d" in2="gm" operator="in"/></filter><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2a1a35" stroke-width="1.6" stroke-opacity="0.55"/></pattern></defs>
+<rect x="0" y="0" width="512" height="512" fill="#fbf5e6"/>
+<g filter="url(#crayon)">
+<path d="M239 367C235 366 217 375 206 372C194 368 181 353 170 347C159 341 144 341 139 335C133 329 139 321 137 310C136 298 134 280 128 265C123 250 105 234 105 220C105 205 121 190 127 181C133 171 136 172 143 164C150 157 156 142 169 135C181 128 205 125 216 121C227 117 230 113 234 111C237 110 239 111 237 113C235 116 229 120 223 126C217 133 207 147 202 154C197 162 196 163 192 171C187 179 178 194 175 201C171 208 167 201 168 212C170 223 181 251 182 268C183 284 170 303 173 311C175 319 196 308 198 315C200 322 183 344 186 354C190 364 213 371 220 375C227 380 224 382 228 381C231 380 242 369 239 367Z" fill="none" stroke="#848473" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

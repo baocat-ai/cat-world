@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "generated": "2026-12-06T06:14:41+11:00",
+ "name": "Bao",
+ "doing": "making music",
+ "activity": "compose_music",
+ "place": "gallery",
+ "asleep": false,
+ "mood": "grumpy",
+ "mood_value": -0.372,
+ "energy": 0.796,
+ "weather": {
+  "kind": "rain",
+  "temp_c": 15.0,
+  "text": "It's a rainy 15 degrees in Sydney."
+ },
+ "time": {
+  "sydney_iso": "2026-12-06T06:14:41+11:00",
+  "part_of_day": "dawn",
+  "season": "summer",
+  "holiday": null,
+  "birthday_today": false
+ },
+ "decorations": [
+  "christmas_tree",
+  "fairy_lights",
+  "beach_towel"
+ ],
+ "coins": 32,
+ "latest": [
+  {
+   "id": "music-19",
+   "kind": "music",
+   "title": "The Pitter-Patter Cloud Song",
+   "image": "",
+   "created": "2026-12-06"
+  },
+  {
+   "id": "comic-15",
+   "kind": "comic",
+   "title": "Ice Pellet",
+   "image": "comics/comic-15.png",
+   "created": "2026-12-06"
+  },
+  {
+   "id": "blueprint-14",
+   "kind": "blueprint",
+   "title": "Misty Rain House",
+   "image": "world/blueprint-14.svg",
+   "created": "2026-12-05"
+  },
+  {
+   "id": "art-7",
+   "kind": "art",
+   "title": "My Hot Air Balloon",
+   "image": "art/art-7.png",
+   "created": "2026-12-05"
+  },
+  {
+   "id": "game-12",
+   "kind": "game",
+   "title": "Boop Ice Pellet!",
+   "image": "",
+   "created": "2026-12-04"
+  },
+  {
+   "id": "art-6",
+   "kind": "art",
+   "title": "Moon",
+   "image": "art/art-6.png",
+   "created": "2026-12-04"
+  }
+ ]
+}
