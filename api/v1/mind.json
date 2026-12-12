@@ -1,0 +1,641 @@
+{
+ "schema_version": 1,
+ "generated": "2026-12-13T03:27:03+11:00",
+ "name": "Bao",
+ "goals": [
+  {
+   "what": "save up for my big dream",
+   "why": "fly over the island in a hot-air balloon",
+   "kind": "save_up",
+   "progress": 0.317
+  },
+  {
+   "what": "get better at finding company",
+   "why": "because I thought about it",
+   "kind": "habit",
+   "progress": 0.25
+  },
+  {
+   "what": "learn about rain",
+   "why": "because rain keeps popping into my head",
+   "kind": "learn",
+   "progress": 0
+  }
+ ],
+ "dream": {
+  "what": "fly over the island in a hot-air balloon",
+  "why": "I want to see my whole island from the sky.",
+  "kind": "big_dream",
+  "progress": 0.5
+ },
+ "wants": [
+  "dream-balloon"
+ ],
+ "worries": [
+  "I'm a bit bored.",
+  "I'm feeling a bit lonely."
+ ],
+ "interests": [
+  {
+   "topic": "cloud",
+   "strength": 0.929
+  },
+  {
+   "topic": "rain",
+   "strength": 0.927
+  },
+  {
+   "topic": "bird",
+   "strength": 0.777
+  },
+  {
+   "topic": "hot air balloon",
+   "strength": 0.708
+  },
+  {
+   "topic": "moon",
+   "strength": 0.653
+  },
+  {
+   "topic": "dog",
+   "strength": 0.563
+  },
+  {
+   "topic": "paper",
+   "strength": 0.506
+  },
+  {
+   "topic": "flight",
+   "strength": 0.486
+  }
+ ],
+ "obsession": "cloud",
+ "saving_for": {
+  "id": "dream-balloon",
+  "label": "my big dream",
+  "target": 60,
+  "have": 19,
+  "progress": 0.317
+ },
+ "projects": [],
+ "brain": {
+  "needs": {
+   "food": 0.476,
+   "energy": 0.776,
+   "fun": 0.118,
+   "social": 0,
+   "comfort": 0.818,
+   "learning": 0.825
+  },
+  "dials": {
+   "energy": 0.706,
+   "mood": 0.469
+  },
+  "mood": {
+   "label": "excited",
+   "valence": -0.168,
+   "arousal": 0.659,
+   "feelings": [
+    {
+     "name": "joy",
+     "amount": 0.495
+    },
+    {
+     "name": "boredom",
+     "amount": 0.159
+    }
+   ]
+  },
+  "deciding_now": {
+   "chose": "daydream",
+   "because": "I am super excited to think about big sheep clouds and go outside to see them all.",
+   "at": "2026-12-13T03:27:03.721277+11:00",
+   "options": [
+    {
+     "action": "map_the_stars",
+     "label": "map the stars",
+     "score": 0.792,
+     "parts": {
+      "bias": 0.38,
+      "learned": 0.0,
+      "mood": 0.082,
+      "need": 0.125,
+      "noise": -0.051,
+      "novelty": 0.257,
+      "personality": 0.0
+     },
+     "reasons": [
+      "it fits my plans and routine right now",
+      "I've never tried it before",
+      "I'm bored",
+      "it suits my mood"
+     ],
+     "against": []
+    },
+    {
+     "action": "eat",
+     "label": "eating",
+     "score": 0.769,
+     "parts": {
+      "bias": 0.1,
+      "learned": 0.439,
+      "mood": 0.0,
+      "need": 0.35,
+      "noise": -0.014,
+      "novelty": -0.106,
+      "personality": 0.0
+     },
+     "reasons": [
+      "it went well last time",
+      "I'm hungry",
+      "it fits my plans and routine right now"
+     ],
+     "against": [
+      "I just did that"
+     ]
+    },
+    {
+     "action": "knock_things_over",
+     "label": "knocking things off the shelf",
+     "score": 0.754,
+     "parts": {
+      "bias": 0.1,
+      "learned": -0.023,
+      "mood": 0.038,
+      "need": 0.443,
+      "noise": -0.019,
+      "novelty": 0.108,
+      "personality": 0.107
+     },
+     "reasons": [
+      "I'm bored",
+      "I haven't done it for a while",
+      "I'm a grumpy cat",
+      "it fits my plans and routine right now"
+     ],
+     "against": []
+    },
+    {
+     "action": "check_sales",
+     "label": "checking its shop",
+     "score": 0.739,
+     "parts": {
+      "bias": 0.38,
+      "learned": 0.054,
+      "mood": 0.0,
+      "need": 0.224,
+      "noise": -0.006,
+      "novelty": 0.051,
+      "personality": 0.037
+     },
+     "reasons": [
+      "it fits my plans and routine right now",
+      "I wonder if anyone liked my things",
+      "it went well last time",
+      "I haven't done it for a while"
+     ],
+     "against": []
+    },
+    {
+     "action": "nap",
+     "label": "having a cat nap",
+     "score": 0.585,
+     "parts": {
+      "bias": 0.009,
+      "learned": 0.221,
+      "mood": -0.04,
+      "need": 0.075,
+      "noise": 0.002,
+      "novelty": -0.047,
+      "personality": 0.365
+     },
+     "reasons": [
+      "I'm a lazy cat",
+      "it went well last time",
+      "I'm sleepy"
+     ],
+     "against": []
+    },
+    {
+     "action": "explore",
+     "label": "exploring outside",
+     "score": 0.522,
+     "parts": {
+      "bias": 0.13,
+      "learned": -0.046,
+      "mood": 0.065,
+      "need": 0.309,
+      "noise": -0.01,
+      "novelty": 0.037,
+      "personality": 0.038
+     },
+     "reasons": [
+      "I'm bored",
+      "it fits my plans and routine right now",
+      "it suits my mood"
+     ],
+     "against": []
+    }
+   ]
+  },
+  "recent_decisions": [
+   {
+    "at": "2026-12-13T03:27:03+11:00",
+    "chose": "daydream",
+    "because": "I am super excited to think about big sheep clouds and go outside to see them all."
+   },
+   {
+    "at": "2026-12-13T03:18:52+11:00",
+    "chose": "watch_window",
+    "because": "I like watching the window, and I'm a curious cat. So: watch the window."
+   },
+   {
+    "at": "2026-12-13T02:18:52+11:00",
+    "chose": "sleep",
+    "because": "I'm going to sleep, because it went well last time and I'm sleepy."
+   },
+   {
+    "at": "2026-12-13T01:58:52+11:00",
+    "chose": "read",
+    "because": "Next on my list: read. (I keep wondering Why do some clouds look like big fluffy white sheep.)"
+   },
+   {
+    "at": "2026-12-13T01:38:52+11:00",
+    "chose": "eat",
+    "because": "Belly is a bit empty, then I want to learn why clouds look like fluffy sheep."
+   },
+   {
+    "at": "2026-12-13T01:23:06+11:00",
+    "chose": "chatter",
+    "because": "Time to chatter. I'm bored."
+   }
+  ]
+ },
+ "values": [
+  "making things",
+  "adventure",
+  "fairness"
+ ],
+ "pulls": [
+  {
+   "kind": "question",
+   "text": "Why do some clouds look like big fluffy white sheep",
+   "weight": 0.5,
+   "opened": "2026-12-09"
+  },
+  {
+   "kind": "work",
+   "text": "finish a blueprint about rain",
+   "weight": 0.5,
+   "opened": "2026-12-13"
+  },
+  {
+   "kind": "want",
+   "text": "know everything about clouds",
+   "weight": 0.478,
+   "opened": "2026-11-17"
+  },
+  {
+   "kind": "want",
+   "text": "make a bird drawing about rain",
+   "weight": 0.45,
+   "opened": "2026-12-12"
+  },
+  {
+   "kind": "work",
+   "text": "build my own library nook",
+   "weight": 0.437,
+   "opened": "2026-12-13"
+  },
+  {
+   "kind": "want",
+   "text": "know everything about rain",
+   "weight": 0.346,
+   "opened": "2026-11-15"
+  },
+  {
+   "kind": "question",
+   "text": "How do rain clouds get heavy enough to drop water",
+   "weight": 0.329,
+   "opened": "2026-12-12"
+  },
+  {
+   "kind": "want",
+   "text": "know everything about birds",
+   "weight": 0.29,
+   "opened": "2026-11-26"
+  }
+ ],
+ "beliefs": [
+  {
+   "text": "making blueprints cheers me up",
+   "evidence": 17,
+   "since": "2026-11-11"
+  },
+  {
+   "text": "making drawings cheers me up",
+   "evidence": 14,
+   "since": "2026-11-12"
+  },
+  {
+   "text": "people like my drawings",
+   "evidence": 13,
+   "since": "2026-11-12"
+  },
+  {
+   "text": "I get there in the end",
+   "evidence": 12,
+   "since": "2026-11-11"
+  },
+  {
+   "text": "making games cheers me up",
+   "evidence": 12,
+   "since": "2026-11-15"
+  },
+  {
+   "text": "making stories cheers me up",
+   "evidence": 11,
+   "since": "2026-11-11"
+  },
+  {
+   "text": "making songs cheers me up",
+   "evidence": 10,
+   "since": "2026-11-18"
+  },
+  {
+   "text": "making comics cheers me up",
+   "evidence": 9,
+   "since": "2026-11-17"
+  },
+  {
+   "text": "people like my comics",
+   "evidence": 9,
+   "since": "2026-11-19"
+  },
+  {
+   "text": "people like my blueprints",
+   "evidence": 8,
+   "since": "2026-11-15"
+  }
+ ],
+ "verdicts": [
+  {
+   "about": "drawings",
+   "line": "Drawings are one of my best things.",
+   "score": 0.896,
+   "visits": 13,
+   "since": "2026-11-29"
+  },
+  {
+   "about": "rain drawings",
+   "line": "Rain drawings: worth it.",
+   "score": 0.694,
+   "visits": 5,
+   "since": "2026-11-29"
+  },
+  {
+   "about": "stories",
+   "line": "Stories are good. I'd do it again.",
+   "score": 0.52,
+   "visits": 9,
+   "since": "2026-11-25"
+  },
+  {
+   "about": "outings",
+   "line": "Outings: nope.",
+   "score": -0.51,
+   "visits": 10,
+   "since": "2026-11-10"
+  },
+  {
+   "about": "games",
+   "line": "Games are good. I'd do it again.",
+   "score": 0.485,
+   "visits": 14,
+   "since": "2026-11-13"
+  },
+  {
+   "about": "reading",
+   "line": "Not sure about reading yet.",
+   "score": 0.457,
+   "visits": 70,
+   "since": "2026-11-10"
+  },
+  {
+   "about": "blueprints",
+   "line": "Blueprints are a mixed bag for me.",
+   "score": 0.452,
+   "visits": 20,
+   "since": "2026-11-11"
+  },
+  {
+   "about": "watching the window",
+   "line": "Watching the window: worth it.",
+   "score": 0.427,
+   "visits": 56,
+   "since": "2026-11-11"
+  },
+  {
+   "about": "bird drawings",
+   "line": "Bird drawings: yes. Always yes.",
+   "score": 0.602,
+   "visits": 2,
+   "since": "2026-12-07"
+  },
+  {
+   "about": "The Curious Cloud",
+   "line": "I like The Curious Cloud, quietly.",
+   "score": 0.396,
+   "visits": 17,
+   "since": "2026-12-03"
+  }
+ ],
+ "promises": [],
+ "unfinished": [
+  {
+   "place": "room",
+   "place_name": "My room",
+   "what": "a blueprint about rain",
+   "since": "2026-12-12"
+  }
+ ],
+ "reading_trails": [
+  {
+   "at": "2026-12-13T01:58:52+11:00",
+   "source": "Simple English Wikipedia",
+   "steps": [
+    {
+     "title": "Gold",
+     "why": "I followed a link I saved earlier, to Gold"
+    },
+    {
+     "title": "Metal",
+     "why": "I am a curious cat and want to learn all about shiny metals!"
+    },
+    {
+     "title": "Electricity",
+     "why": "I'd never read about Electricity before"
+    }
+   ],
+   "facts": [
+    "Gold is a soft, bright yellow metal that is really easy to shape into sheets or wires!",
+    "It is super tough and barely reacts with anything, not even most acids."
+   ]
+  },
+  {
+   "at": "2026-12-12T22:16:17+11:00",
+   "source": "Simple English Wikipedia",
+   "steps": [
+    {
+     "title": "Sound",
+     "why": "I followed a link I saved earlier, to Sound"
+    },
+    {
+     "title": "Molecule",
+     "why": "I want to learn more about those tiny, fast-moving things!"
+    },
+    {
+     "title": "Atom",
+     "why": "Atoms sounded interesting"
+    }
+   ],
+   "facts": [
+    "Sound can actually mean a body of water, like a big bay!",
+    "All sounds are made by tiny molecules vibrating back and forth."
+   ]
+  },
+  {
+   "at": "2026-12-12T19:55:50+11:00",
+   "source": "Simple English Wikipedia",
+   "steps": [
+    {
+     "title": "Cloud",
+     "why": "I wanted to learn about cloud for a goal"
+    }
+   ],
+   "facts": [
+    "Clouds are heavy.",
+    "This is called the \"water cycle\"."
+   ]
+  },
+  {
+   "at": "2026-12-12T17:29:41+11:00",
+   "source": "Simple English Wikipedia",
+   "steps": [
+    {
+     "title": "Hot air balloon",
+     "why": "I wanted to learn about hot air balloon for a goal"
+    },
+    {
+     "title": "Density",
+     "why": "I want to learn more about how heavy or light air can be!"
+    },
+    {
+     "title": "Volume",
+     "why": "I'd never read about Volume before"
+    }
+   ],
+   "facts": [
+    "Balloons can carry more weight on a cold day!",
+    "A hot air balloon is a type of aircraft."
+   ]
+  }
+ ],
+ "thoughts": [
+  {
+   "at": "2026-12-13T01:38:52+11:00",
+   "text": "Bowl is bare. Want to draw rain birds with a friend, but my tummy is making loud sound waves. Need snacks for my big balloon trip.",
+   "wonder": "Why do some clouds look like big fluffy white sheep?"
+  },
+  {
+   "at": "2026-12-12T19:55:50+11:00",
+   "text": "I keep thinking about something I read: Balloons can carry more weight on a cold day.",
+   "wonder": ""
+  },
+  {
+   "at": "2026-12-12T17:43:52+11:00",
+   "text": "No food left. Empty bowl makes me grumpy. Need a buddy to share a big balloon and talk about cold air making things float.",
+   "wonder": "How do rain clouds get heavy enough to drop water?"
+  },
+  {
+   "at": "2026-12-12T13:57:32+11:00",
+   "text": "Spilled my paint water. Still grumpy, but flying sounds nice. If birds just push against gas to go up, maybe I can too.",
+   "wonder": "How do hot air balloons stay up in the sky?"
+  }
+ ],
+ "wishes": {
+  "open": [
+   {
+    "id": 3,
+    "thing": "a giant rainbow cat tower",
+    "why": "I need a super tall spot to sit high above the island and look majestic in the clouds.",
+    "where": "on my island",
+    "status": "open",
+    "status_words": "wished for",
+    "kind": "needs making"
+   },
+   {
+    "id": 4,
+    "thing": "a bird bath",
+    "why": "So the birds have somewhere to splash. I promise I will only watch.",
+    "where": "in the garden",
+    "status": "open",
+    "status_words": "wished for",
+    "kind": "needs making"
+   },
+   {
+    "id": 5,
+    "thing": "an outdoor painting wall",
+    "why": "So I can paint the waves while they are still moving.",
+    "where": "by the sea",
+    "status": "open",
+    "status_words": "wished for",
+    "kind": "needs making"
+   }
+  ],
+  "came_true": [
+   {
+    "id": 2,
+    "thing": "a tree swing",
+    "why": "So I can swing high and pretend I'm flying.",
+    "where": "under the biggest tree",
+    "status": "came_true",
+    "status_words": "came true!",
+    "kind": "needs making"
+   },
+   {
+    "id": 1,
+    "thing": "a statue of me",
+    "why": "So the frogs remember me when I nap.",
+    "where": "by the pond",
+    "status": "came_true",
+    "status_words": "came true!",
+    "kind": "needs making"
+   }
+  ]
+ },
+ "big_dream": {
+  "came_true": [],
+  "what": "fly over the island in a hot-air balloon",
+  "why": "I want to see my whole island from the sky.",
+  "steps": [
+   {
+    "what": "save 60 coins in my dream jar",
+    "done": false
+   },
+   {
+    "what": "learn all about hot air balloons",
+    "done": true
+   },
+   {
+    "what": "draw the island as a bird would see it",
+    "done": true
+   },
+   {
+    "what": "ask for a hot-air balloon",
+    "done": false
+   }
+  ],
+  "progress": 0.5
+ }
+}

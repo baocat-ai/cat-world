@@ -1,0 +1,257 @@
+{
+ "schema_version": 1,
+ "generated": "2026-12-13T03:27:03+11:00",
+ "items": [
+  {
+   "at": "2026-12-13T03:27:03+11:00",
+   "kind": "did",
+   "text": "Daydreamed about how moon and paper might be connected (it remembered facts about boths)."
+  },
+  {
+   "at": "2026-12-13T03:18:52+11:00",
+   "kind": "did",
+   "text": "Watched the clouds drift over Sydney."
+  },
+  {
+   "at": "2026-12-13T03:18:52+11:00",
+   "kind": "felt",
+   "text": "Is completely obsessed with cloud!"
+  },
+  {
+   "at": "2026-12-13T02:18:52+11:00",
+   "kind": "did",
+   "text": "Had a long snooze in the basket."
+  },
+  {
+   "at": "2026-12-13T01:58:52+11:00",
+   "kind": "did",
+   "text": "Followed a reading trail: Gold, then Metal, then Electricity."
+  },
+  {
+   "at": "2026-12-13T01:58:52+11:00",
+   "kind": "did",
+   "text": "Read about electricity in Simple Wikipedia (Electricity)"
+  },
+  {
+   "at": "2026-12-13T01:58:52+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about electricity"
+  },
+  {
+   "at": "2026-12-13T01:58:52+11:00",
+   "kind": "did",
+   "text": "Read about metal in Simple Wikipedia (Metal)"
+  },
+  {
+   "at": "2026-12-13T01:58:52+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about metal"
+  },
+  {
+   "at": "2026-12-13T01:58:52+11:00",
+   "kind": "noticed",
+   "text": "Noticed a new topic: metal"
+  },
+  {
+   "at": "2026-12-13T01:58:52+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about gold"
+  },
+  {
+   "at": "2026-12-13T01:58:52+11:00",
+   "kind": "did",
+   "text": "Read about gold in Simple Wikipedia (Gold)"
+  },
+  {
+   "at": "2026-12-13T01:58:52+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about gold"
+  },
+  {
+   "at": "2026-12-13T01:58:52+11:00",
+   "kind": "noticed",
+   "text": "Noticed new topics: silver, art"
+  },
+  {
+   "at": "2026-12-13T01:38:52+11:00",
+   "kind": "did",
+   "text": "Had lunch."
+  },
+  {
+   "at": "2026-12-13T01:38:52+11:00",
+   "kind": "mind",
+   "text": "Why do some clouds look like big fluffy white sheep?"
+  },
+  {
+   "at": "2026-12-13T01:38:52+11:00",
+   "kind": "mind",
+   "text": "Bowl is bare. Want to draw rain birds with a friend, but my tummy is making loud sound waves. Need snacks for my big balloon trip."
+  },
+  {
+   "at": "2026-12-13T01:23:06+11:00",
+   "kind": "mind",
+   "text": "What if I built my own library nook? I'd call it The Water Page."
+  },
+  {
+   "at": "2026-12-13T01:23:06+11:00",
+   "kind": "mind",
+   "text": "Had an idea after loving printing press: build its own library nook, \"The Water Page\"."
+  },
+  {
+   "at": "2026-12-13T01:03:06+11:00",
+   "kind": "did",
+   "text": "Had a cat nap on the sofa."
+  },
+  {
+   "at": "2026-12-13T00:43:06+11:00",
+   "kind": "mind",
+   "text": "Blueprints about a ball of yarn: worth it."
+  },
+  {
+   "at": "2026-12-13T00:43:06+11:00",
+   "kind": "made",
+   "text": "Designed \"Misty Ball of Yarn House\".",
+   "ref": "blueprint-20"
+  },
+  {
+   "at": "2026-12-13T00:23:06+11:00",
+   "kind": "did",
+   "text": "Finished building its own observatory, \"The Rainy Day Moon\"!"
+  },
+  {
+   "at": "2026-12-13T00:23:06+11:00",
+   "kind": "mind",
+   "text": "That took 27 days. Worth every one. All because I couldn't stop thinking about moons. First thing: I'm going to look through the telescope."
+  },
+  {
+   "at": "2026-12-13T00:23:06+11:00",
+   "kind": "did",
+   "text": "Finished building its own observatory, \"The Rainy Day Moon\"!"
+  },
+  {
+   "at": "2026-12-13T00:03:06+11:00",
+   "kind": "did",
+   "text": "Had lunch."
+  },
+  {
+   "at": "2026-12-13T00:03:06+11:00",
+   "kind": "did",
+   "text": "Bao woke up and stretched."
+  },
+  {
+   "at": "2026-12-12T22:36:17+11:00",
+   "kind": "did",
+   "text": "Wrote a diary entry: Discovering ants"
+  },
+  {
+   "at": "2026-12-12T22:36:17+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling sleepy."
+  },
+  {
+   "at": "2026-12-12T22:36:17+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling hungry."
+  },
+  {
+   "at": "2026-12-12T22:36:17+11:00",
+   "kind": "did",
+   "text": "Bao curled up on the desk and fell asleep."
+  },
+  {
+   "at": "2026-12-12T22:16:17+11:00",
+   "kind": "did",
+   "text": "Followed a reading trail: Sound, then Molecule, then Atom."
+  },
+  {
+   "at": "2026-12-12T22:16:17+11:00",
+   "kind": "did",
+   "text": "Re-read about atom in Simple Wikipedia (Atom)"
+  },
+  {
+   "at": "2026-12-12T22:16:17+11:00",
+   "kind": "noticed",
+   "text": "Noticed new topics: proton, experiment, gold"
+  },
+  {
+   "at": "2026-12-12T22:16:17+11:00",
+   "kind": "did",
+   "text": "Re-read about molecule in Simple Wikipedia (Molecule)"
+  },
+  {
+   "at": "2026-12-12T22:16:17+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about sounds"
+  },
+  {
+   "at": "2026-12-12T22:16:17+11:00",
+   "kind": "did",
+   "text": "Read about sound in Simple Wikipedia (Sound)"
+  },
+  {
+   "at": "2026-12-12T22:16:17+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about sounds"
+  },
+  {
+   "at": "2026-12-12T22:16:17+11:00",
+   "kind": "noticed",
+   "text": "Noticed a new topic: lizard"
+  },
+  {
+   "at": "2026-12-12T22:16:17+11:00",
+   "kind": "noticed",
+   "text": "A little gecko ran up the outside of the window."
+  },
+  {
+   "at": "2026-12-12T21:56:17+11:00",
+   "kind": "did",
+   "text": "Worked on The Rainy Day Moon (89% done)."
+  },
+  {
+   "at": "2026-12-12T21:56:17+11:00",
+   "kind": "mind",
+   "text": "Right. Building The Rainy Day Moon won't finish itself."
+  },
+  {
+   "at": "2026-12-12T21:35:50+11:00",
+   "kind": "did",
+   "text": "Sat facing the wall, making a point."
+  },
+  {
+   "at": "2026-12-12T20:35:50+11:00",
+   "kind": "did",
+   "text": "Had a long snooze on the desk."
+  },
+  {
+   "at": "2026-12-12T19:55:50+11:00",
+   "kind": "did",
+   "text": "Re-read about cloud in Simple Wikipedia (Cloud)"
+  },
+  {
+   "at": "2026-12-12T19:55:50+11:00",
+   "kind": "mind",
+   "text": "I keep thinking about something I read: Balloons can carry more weight on a cold day."
+  },
+  {
+   "at": "2026-12-12T19:43:52+11:00",
+   "kind": "did",
+   "text": "Had dinner."
+  },
+  {
+   "at": "2026-12-12T19:43:52+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling hungry."
+  },
+  {
+   "at": "2026-12-12T19:23:52+11:00",
+   "kind": "did",
+   "text": "Sat facing the wall, making a point."
+  },
+  {
+   "at": "2026-12-12T19:03:52+11:00",
+   "kind": "did",
+   "text": "Watched the clouds drift over Sydney."
+  }
+ ]
+}

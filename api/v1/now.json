@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "generated": "2026-12-13T03:27:03+11:00",
+ "name": "Bao",
+ "doing": "daydreaming",
+ "activity": "daydream",
+ "place": "room",
+ "asleep": false,
+ "mood": "excited",
+ "mood_value": -0.168,
+ "energy": 0.776,
+ "weather": {
+  "kind": "cloudy",
+  "temp_c": 18.2,
+  "text": "It's a cloudy 18 degrees in Sydney."
+ },
+ "time": {
+  "sydney_iso": "2026-12-13T03:27:03+11:00",
+  "part_of_day": "night",
+  "season": "summer",
+  "holiday": null,
+  "birthday_today": false
+ },
+ "decorations": [
+  "christmas_tree",
+  "fairy_lights",
+  "beach_towel"
+ ],
+ "coins": 19,
+ "latest": [
+  {
+   "id": "blueprint-20",
+   "kind": "blueprint",
+   "title": "Misty Ball of Yarn House",
+   "image": "world/blueprint-20.svg",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "blueprint-18",
+   "kind": "blueprint",
+   "title": "Shadowy Cloud House",
+   "image": "world/blueprint-18.svg",
+   "created": "2026-12-12"
+  },
+  {
+   "id": "comic-20",
+   "kind": "comic",
+   "title": "Another Rainy Day",
+   "image": "comics/comic-20.png",
+   "created": "2026-12-11"
+  },
+  {
+   "id": "art-14",
+   "kind": "art",
+   "title": "Garden",
+   "image": "art/art-14.png",
+   "created": "2026-12-11"
+  },
+  {
+   "id": "story-20",
+   "kind": "story",
+   "title": "Shrub",
+   "image": "",
+   "created": "2026-12-11"
+  },
+  {
+   "id": "art-13",
+   "kind": "art",
+   "title": "My Rain",
+   "image": "art/art-13.png",
+   "created": "2026-12-11"
+  }
+ ]
+}

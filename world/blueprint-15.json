@@ -1,0 +1,64 @@
+{
+ "name": "Shadowy Grey Day House",
+ "parts": [
+  {
+   "colour": "#787a7e",
+   "label": "walls",
+   "material": "stone",
+   "pos": [
+    3.44,
+    0.0,
+    3.5
+   ],
+   "rotation": 3.1,
+   "size": [
+    5.0,
+    3.0,
+    4.0
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#70564b",
+   "label": "door",
+   "material": "wood",
+   "pos": [
+    4.56,
+    0.0,
+    5.6
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.0,
+    2.0,
+    0.2
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#714643",
+   "label": "roof",
+   "material": "tiles",
+   "pos": [
+    3.44,
+    3.0,
+    3.5
+   ],
+   "rotation": 0.0,
+   "size": [
+    5.6,
+    3.0,
+    4.6
+   ],
+   "type": "wedge"
+  }
+ ],
+ "schema": 1,
+ "size": [
+  7,
+  7,
+  16
+ ],
+ "structure": "house",
+ "tone": "gloomy"
+}

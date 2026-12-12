@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Rain!!</title>
+<desc>A wobbly teal scribble of rain.</desc>
+<defs><filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="462" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.9" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="1.4 0.45" numOctaves="2" seed="469" result="g"/><feColorMatrix in="g" type="luminanceToAlpha" result="ga"/><feComponentTransfer in="ga" result="gm"><feFuncA type="table" tableValues="1 1 0.95 0.56 0.26"/></feComponentTransfer><feComposite in="d" in2="gm" operator="in"/></filter><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2a1a35" stroke-width="1.6" stroke-opacity="0.55"/></pattern></defs>
+<rect x="0" y="0" width="512" height="512" fill="#fbf5e6"/>
+<g filter="url(#crayon)">
+<path d="M219 230C219 228 217 226 217 219C217 213 222 204 221 193C220 182 207 161 212 153C217 145 242 148 250 147C258 145 251 145 259 145C268 145 291 141 301 145C310 150 315 165 316 172C317 179 307 177 308 185C309 193 323 209 322 217C321 225 308 226 302 234C297 242 295 262 290 266C285 270 278 259 271 256C263 253 251 254 244 248C238 242 233 226 231 221" fill="none" stroke="#416569" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M246 246C246 248 248 258 245 260C242 262 232 257 227 259C221 261 216 269 212 271C207 274 204 277 200 272C196 267 191 250 188 244C185 237 184 236 183 231C182 227 181 221 181 216C182 211 177 207 184 202C191 196 212 185 221 184C230 184 232 196 236 198C239 200 238 192 242 194C247 196 257 202 261 208C266 214 268 223 268 230C268 236 263 244 262 247" fill="none" stroke="#416569" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
