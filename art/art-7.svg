@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>My Hot Air Balloon</title>
+<desc>A simple outline drawing of a balloon.</desc>
+<defs><filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="521" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="1.4 0.45" numOctaves="2" seed="528" result="g"/><feColorMatrix in="g" type="luminanceToAlpha" result="ga"/><feComponentTransfer in="ga" result="gm"><feFuncA type="table" tableValues="1 1 0.95 0.58 0.28"/></feComponentTransfer><feComposite in="d" in2="gm" operator="in"/></filter><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2a1a35" stroke-width="1.6" stroke-opacity="0.55"/></pattern></defs>
+<rect x="0" y="0" width="512" height="512" fill="#fbf5e6"/>
+<g filter="url(#crayon)">
+<path d="M257 264C259 271 268 285 269 304C270 322 262 365 261 377" fill="none" stroke="#4b494f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 253C245 252 239 248 235 243C231 239 229 233 226 227C223 221 219 214 218 207C218 200 221 192 224 186C226 180 231 175 235 170C238 166 242 162 246 159C251 156 256 154 262 154C267 155 275 157 279 161C284 165 286 174 288 180C290 187 292 193 292 200C293 207 293 214 292 221C290 228 286 235 283 240C279 245 274 248 268 250C263 253 256 254 250 253Z" fill="none" stroke="#76655a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M253 252C255 253 259 256 258 256C257 255 247 249 247 248C246 248 251 251 253 252Z" fill="none" stroke="#76655a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

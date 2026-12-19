@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Big Star</title>
+<desc>A bright crayon picture of a star.</desc>
+<defs><filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="461" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.3" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="1.4 0.45" numOctaves="2" seed="468" result="g"/><feColorMatrix in="g" type="luminanceToAlpha" result="ga"/><feComponentTransfer in="ga" result="gm"><feFuncA type="table" tableValues="1 1 0.95 0.60 0.30"/></feComponentTransfer><feComposite in="d" in2="gm" operator="in"/></filter><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2a1a35" stroke-width="1.6" stroke-opacity="0.55"/></pattern></defs>
+<rect x="0" y="0" width="512" height="512" fill="#fbf5e6"/>
+<g filter="url(#crayon)">
+<path d="M274 117C280 126 290 161 298 173C306 185 306 187 323 190C341 193 388 190 401 193C415 196 412 197 405 209C398 221 371 251 361 266C351 280 348 278 347 297C347 317 358 367 358 383C358 399 360 397 348 392C336 386 301 357 285 350C270 344 270 346 253 352C236 359 196 385 182 389C168 394 166 394 168 380C171 366 194 322 197 305C200 288 201 292 188 278C176 264 134 231 123 220C113 208 113 212 126 209C138 207 181 210 197 206C213 201 211 196 221 182C231 168 250 132 259 121C268 110 267 108 274 117Z" fill="#e2c772" fill-opacity="0.92"/>
+<path d="M249 250C250 252 251 255 251 257C251 259 250 263 249 264C247 266 244 268 242 268C239 268 236 267 234 266C232 264 230 261 230 259C229 257 230 254 231 252C233 250 235 248 237 247C239 246 241 246 243 247C245 247 248 249 249 250Z" fill="#4a474f" fill-opacity="0.92"/>
+<path d="M278 251C279 249 281 247 284 246C286 245 289 245 291 246C293 247 295 249 296 251C298 253 298 256 297 258C297 260 295 262 294 264C292 265 290 266 287 266C285 266 283 265 281 264C279 262 278 260 277 258C277 256 277 253 278 251Z" fill="#4a474f" fill-opacity="0.92"/>
+<path d="M285 280C284 281 283 285 281 287C279 289 276 291 273 292C271 293 266 294 263 294C260 294 257 293 254 292C252 291 250 290 247 288C245 286 242 282 241 281" fill="none" stroke="#4a474f" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

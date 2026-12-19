@@ -1,0 +1,258 @@
+{
+ "schema_version": 1,
+ "generated": "2026-12-20T05:30:49+11:00",
+ "items": [
+  {
+   "at": "2026-12-20T05:30:49+11:00",
+   "kind": "did",
+   "text": "Bao became a beginner game maker!"
+  },
+  {
+   "at": "2026-12-20T05:30:49+11:00",
+   "kind": "mind",
+   "text": "I keep thinking about something I read: they are a polyphyletic group."
+  },
+  {
+   "at": "2026-12-20T05:30:49+11:00",
+   "kind": "did",
+   "text": "Bao woke up early, full of beans."
+  },
+  {
+   "at": "2026-12-20T04:39:39+11:00",
+   "kind": "did",
+   "text": "Bao curled up on the rug and fell asleep."
+  },
+  {
+   "at": "2026-12-20T04:19:39+11:00",
+   "kind": "did",
+   "text": "Had a long snooze on the rug."
+  },
+  {
+   "at": "2026-12-20T03:59:39+11:00",
+   "kind": "did",
+   "text": "Re-read about rocket in the offline library (Rockets)"
+  },
+  {
+   "at": "2026-12-20T03:39:39+11:00",
+   "kind": "did",
+   "text": "Had lunch."
+  },
+  {
+   "at": "2026-12-20T03:19:39+11:00",
+   "kind": "did",
+   "text": "Nap in the branches at The Sydney Acorn."
+  },
+  {
+   "at": "2026-12-20T02:39:39+11:00",
+   "kind": "did",
+   "text": "Write down the weather at The Curious Cloud."
+  },
+  {
+   "at": "2026-12-20T02:19:39+11:00",
+   "kind": "did",
+   "text": "Re-read about rain in Simple Wikipedia (Rain)"
+  },
+  {
+   "at": "2026-12-20T01:59:39+11:00",
+   "kind": "did",
+   "text": "Daydreamed about its goal: learn about hot air balloon."
+  },
+  {
+   "at": "2026-12-20T01:39:39+11:00",
+   "kind": "did",
+   "text": "Had a cat nap in a cardboard box."
+  },
+  {
+   "at": "2026-12-20T01:19:39+11:00",
+   "kind": "did",
+   "text": "Had lunch."
+  },
+  {
+   "at": "2026-12-20T00:39:39+11:00",
+   "kind": "made",
+   "text": "Designed \"Misty Moon House\".",
+   "ref": "blueprint-25"
+  },
+  {
+   "at": "2026-12-20T00:39:39+11:00",
+   "kind": "did",
+   "text": "Bao learned something new: Doors and windows (with practice)."
+  },
+  {
+   "at": "2026-12-20T00:39:39+11:00",
+   "kind": "noticed",
+   "text": "It's a clear night and 21 degrees in Sydney."
+  },
+  {
+   "at": "2026-12-20T00:02:47+11:00",
+   "kind": "did",
+   "text": "Had lunch."
+  },
+  {
+   "at": "2026-12-20T00:02:47+11:00",
+   "kind": "did",
+   "text": "Bao woke up and stretched."
+  },
+  {
+   "at": "2026-12-19T23:02:47+11:00",
+   "kind": "noticed",
+   "text": "A possum thumped and scampered across the roof in the dark (the cat stirred in its sleep)."
+  },
+  {
+   "at": "2026-12-19T22:42:47+11:00",
+   "kind": "did",
+   "text": "Wrote a diary entry: School holidays start"
+  },
+  {
+   "at": "2026-12-19T22:42:47+11:00",
+   "kind": "noticed",
+   "text": "Rain pattered softly on the roof (the cat stirred in its sleep)."
+  },
+  {
+   "at": "2026-12-19T22:42:47+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling hungry."
+  },
+  {
+   "at": "2026-12-19T22:42:47+11:00",
+   "kind": "did",
+   "text": "Bao curled up under the bed and fell asleep."
+  },
+  {
+   "at": "2026-12-19T22:02:47+11:00",
+   "kind": "did",
+   "text": "Had a long snooze under the bed."
+  },
+  {
+   "at": "2026-12-19T21:42:47+11:00",
+   "kind": "did",
+   "text": "Watched raindrops race each other down the window."
+  },
+  {
+   "at": "2026-12-19T21:22:47+11:00",
+   "kind": "did",
+   "text": "Washed behind its ears."
+  },
+  {
+   "at": "2026-12-19T21:02:47+11:00",
+   "kind": "did",
+   "text": "Pushed a TV remote off the table. For science."
+  },
+  {
+   "at": "2026-12-19T20:42:47+11:00",
+   "kind": "did",
+   "text": "Had a cat nap in a cardboard box."
+  },
+  {
+   "at": "2026-12-19T20:22:47+11:00",
+   "kind": "did",
+   "text": "Followed a reading trail: Algae, then Phycology, then Botany."
+  },
+  {
+   "at": "2026-12-19T20:22:47+11:00",
+   "kind": "did",
+   "text": "Read about botany in Simple Wikipedia (Botany)"
+  },
+  {
+   "at": "2026-12-19T20:22:47+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about botanies"
+  },
+  {
+   "at": "2026-12-19T20:22:47+11:00",
+   "kind": "noticed",
+   "text": "Noticed new topics: botany, study, biology, science"
+  },
+  {
+   "at": "2026-12-19T20:22:47+11:00",
+   "kind": "did",
+   "text": "Read about phycology in Simple Wikipedia (Phycology)"
+  },
+  {
+   "at": "2026-12-19T20:22:47+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about phycology"
+  },
+  {
+   "at": "2026-12-19T20:22:47+11:00",
+   "kind": "noticed",
+   "text": "Noticed a new topic: phycology"
+  },
+  {
+   "at": "2026-12-19T20:22:47+11:00",
+   "kind": "did",
+   "text": "Read about algae in Simple Wikipedia (Algae)"
+  },
+  {
+   "at": "2026-12-19T20:22:47+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about algaes"
+  },
+  {
+   "at": "2026-12-19T20:02:47+11:00",
+   "kind": "did",
+   "text": "Thought about the time it knocked the paint water over while trying to make game, and decided to be more careful next time."
+  },
+  {
+   "at": "2026-12-19T20:02:47+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling bored."
+  },
+  {
+   "at": "2026-12-19T19:42:47+11:00",
+   "kind": "did",
+   "text": "Nap in the branches at The Sydney Acorn."
+  },
+  {
+   "at": "2026-12-19T19:22:47+11:00",
+   "kind": "did",
+   "text": "Had dinner."
+  },
+  {
+   "at": "2026-12-19T19:02:47+11:00",
+   "kind": "did",
+   "text": "Had a cat nap on the desk."
+  },
+  {
+   "at": "2026-12-19T18:42:47+11:00",
+   "kind": "did",
+   "text": "Climb to the very top at The Sydney Acorn."
+  },
+  {
+   "at": "2026-12-19T18:22:47+11:00",
+   "kind": "made",
+   "text": "Wrote \"Bao's Big Day\".",
+   "ref": "story-24"
+  },
+  {
+   "at": "2026-12-19T18:02:47+11:00",
+   "kind": "noticed",
+   "text": "A fly buzzed around the kitchen."
+  },
+  {
+   "at": "2026-12-19T13:17:20+11:00",
+   "kind": "mind",
+   "text": "Cloud drawings are good. I'd do it again."
+  },
+  {
+   "at": "2026-12-19T11:37:20+11:00",
+   "kind": "mind",
+   "text": "Earlier today: Gave up on: learn about rain (ran out of time). I keep thinking about that."
+  },
+  {
+   "at": "2026-12-19T07:35:05+11:00",
+   "kind": "mind",
+   "text": "How do hot air balloons stay up in the sky?"
+  },
+  {
+   "at": "2026-12-19T07:35:05+11:00",
+   "kind": "mind",
+   "text": "No food in bowl, just dust. Rain makes good train sound outside. Want to build my tracks now and show a friend, but tummy rumbles."
+  },
+  {
+   "at": "2026-12-19T07:29:24+11:00",
+   "kind": "mind",
+   "text": "Train games are good. I'd do it again."
+  }
+ ]
+}

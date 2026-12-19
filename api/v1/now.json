@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "generated": "2026-12-20T05:30:49+11:00",
+ "name": "Bao",
+ "doing": "working on a big project",
+ "activity": "work_on_project",
+ "place": "gallery",
+ "asleep": false,
+ "mood": "grumpy",
+ "mood_value": -0.208,
+ "energy": 0.9,
+ "weather": {
+  "kind": "clear",
+  "temp_c": 19.5,
+  "text": "It's a clear night and 20 degrees in Sydney."
+ },
+ "time": {
+  "sydney_iso": "2026-12-20T05:30:49+11:00",
+  "part_of_day": "dawn",
+  "season": "summer",
+  "holiday": null,
+  "birthday_today": false
+ },
+ "decorations": [
+  "christmas_tree",
+  "fairy_lights",
+  "beach_towel"
+ ],
+ "coins": 3,
+ "latest": [
+  {
+   "id": "blueprint-25",
+   "kind": "blueprint",
+   "title": "Misty Moon House",
+   "image": "world/blueprint-25.svg",
+   "created": "2026-12-20"
+  },
+  {
+   "id": "story-24",
+   "kind": "story",
+   "title": "Bao's Big Day",
+   "image": "",
+   "created": "2026-12-19"
+  },
+  {
+   "id": "art-18",
+   "kind": "art",
+   "title": "My Lonely Cloud",
+   "image": "art/art-18.png",
+   "created": "2026-12-19"
+  },
+  {
+   "id": "game-20",
+   "kind": "game",
+   "title": "Boop Train!",
+   "image": "",
+   "created": "2026-12-19"
+  },
+  {
+   "id": "story-23",
+   "kind": "story",
+   "title": "Bao and the Rain",
+   "image": "",
+   "created": "2026-12-19"
+  },
+  {
+   "id": "game-19",
+   "kind": "game",
+   "title": "Dog Click",
+   "image": "",
+   "created": "2026-12-18"
+  }
+ ]
+}

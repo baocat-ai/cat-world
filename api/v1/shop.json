@@ -1,0 +1,42 @@
+{
+ "schema_version": 1,
+ "generated": "2026-12-20T05:30:49+11:00",
+ "coins": 3,
+ "earned": 125,
+ "spent": 122,
+ "saving_for": {
+  "id": "place-library_nook",
+  "label": "The Water Page",
+  "target": 8,
+  "have": 3,
+  "progress": 0.375
+ },
+ "owned": [
+  {
+   "label": "Feather Wand",
+   "category": "toy",
+   "count": 1,
+   "in_use": false
+  },
+  {
+   "label": "Wind-up Toy Train",
+   "category": "toy",
+   "count": 1,
+   "in_use": false
+  }
+ ],
+ "bought": [
+  {
+   "at": "2026-11-23T05:55:58+11:00",
+   "label": "Wind-up Toy Train",
+   "price": 9
+  },
+  {
+   "at": "2026-11-11T00:28:15+11:00",
+   "label": "Feather Wand",
+   "price": 5
+  }
+ ],
+ "for_sale": 40,
+ "sold": 16
+}

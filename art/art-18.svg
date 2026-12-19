@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>My Lonely Cloud</title>
+<desc>A crayon picture of a cloud.</desc>
+<defs><filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="523" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="1.4 0.45" numOctaves="2" seed="530" result="g"/><feColorMatrix in="g" type="luminanceToAlpha" result="ga"/><feComponentTransfer in="ga" result="gm"><feFuncA type="table" tableValues="1 1 0.95 0.60 0.30"/></feComponentTransfer><feComposite in="d" in2="gm" operator="in"/></filter><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2a1a35" stroke-width="1.6" stroke-opacity="0.55"/></pattern></defs>
+<rect x="0" y="0" width="512" height="512" fill="#fbf5e6"/>
+<g filter="url(#crayon)">
+<path d="M170 215C177 212 186 212 194 215C201 217 209 225 215 229C222 234 229 237 233 243C236 248 236 256 236 263C236 270 234 278 232 286C229 294 226 304 221 309C215 313 208 312 200 313C193 314 182 316 175 315C168 314 164 309 158 305C152 302 144 301 141 295C138 288 140 275 139 267C139 259 139 252 140 246C142 240 146 237 151 231C156 226 163 218 170 215Z" fill="#757d89" fill-opacity="0.92"/>
+<path d="M318 270C314 278 300 286 292 293C283 299 276 306 267 308C259 310 251 308 240 306C229 305 211 305 203 300C196 294 199 282 195 273C192 263 184 254 182 243C180 233 177 218 183 209C188 200 204 197 213 190C221 184 224 174 234 170C243 166 261 164 270 167C279 170 282 182 290 188C297 195 310 199 314 208C318 217 315 230 315 240C316 250 322 261 318 270Z" fill="#757d89" fill-opacity="0.92"/>
+<path d="M372 259C372 266 366 274 362 280C359 287 356 291 352 297C348 303 343 313 337 316C331 320 323 318 316 316C309 314 302 310 295 306C288 301 279 297 276 292C272 286 273 279 272 272C272 265 270 257 271 250C272 243 275 236 280 231C285 226 294 223 301 220C308 217 315 214 322 215C330 215 339 219 345 223C352 226 358 230 363 236C367 242 372 251 372 259Z" fill="#757d89" fill-opacity="0.92"/>
+</g>
+</svg>

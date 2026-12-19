@@ -1,0 +1,64 @@
+{
+ "name": "Wild Sun House",
+ "parts": [
+  {
+   "colour": "#d36a68",
+   "label": "walls",
+   "material": "brick",
+   "pos": [
+    3.26,
+    0.0,
+    3.0
+   ],
+   "rotation": 0.0,
+   "size": [
+    5.0,
+    3.0,
+    4.0
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#bb872e",
+   "label": "door",
+   "material": "wood",
+   "pos": [
+    3.0,
+    0.4,
+    5.1
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.0,
+    2.0,
+    0.2
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#8e4a3a",
+   "label": "roof",
+   "material": "tiles",
+   "pos": [
+    3.26,
+    3.0,
+    3.0
+   ],
+   "rotation": 0.0,
+   "size": [
+    5.6,
+    3.0,
+    4.6
+   ],
+   "type": "wedge"
+  }
+ ],
+ "schema": 1,
+ "size": [
+  7,
+  6,
+  16
+ ],
+ "structure": "house",
+ "tone": "wild"
+}
