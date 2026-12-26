@@ -1,0 +1,81 @@
+{
+ "name": "Shadowy Insect House",
+ "parts": [
+  {
+   "colour": "#787a7e",
+   "label": "walls",
+   "material": "stone",
+   "pos": [
+    4.34,
+    0.0,
+    3.5
+   ],
+   "rotation": 356.3,
+   "size": [
+    6.0,
+    3.0,
+    5.0
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#337b7f",
+   "label": "door",
+   "material": "wood",
+   "pos": [
+    2.63,
+    0.0,
+    6.1
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.0,
+    2.0,
+    0.2
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#90acbd",
+   "label": "window",
+   "material": "glass",
+   "pos": [
+    5.72,
+    1.1,
+    6.1
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.0,
+    1.0,
+    0.2
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#714643",
+   "label": "roof",
+   "material": "tiles",
+   "pos": [
+    4.34,
+    3.0,
+    3.5
+   ],
+   "rotation": 0.0,
+   "size": [
+    6.6,
+    3.25,
+    5.6
+   ],
+   "type": "wedge"
+  }
+ ],
+ "schema": 1,
+ "size": [
+  8,
+  9,
+  16
+ ],
+ "structure": "house",
+ "tone": "gloomy"
+}

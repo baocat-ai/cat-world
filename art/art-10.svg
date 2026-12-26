@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Bird!!</title>
+<desc>A crayon picture of a bird.</desc>
+<defs><filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="438" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="1.4 0.45" numOctaves="2" seed="445" result="g"/><feColorMatrix in="g" type="luminanceToAlpha" result="ga"/><feComponentTransfer in="ga" result="gm"><feFuncA type="table" tableValues="1 1 0.95 0.59 0.29"/></feComponentTransfer><feComposite in="d" in2="gm" operator="in"/></filter><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2a1a35" stroke-width="1.6" stroke-opacity="0.55"/></pattern></defs>
+<rect x="0" y="0" width="512" height="512" fill="#fbf5e6"/>
+<g filter="url(#crayon)">
+<path d="M333 267C340 263 367 252 375 250C384 249 385 251 385 258C386 265 383 286 380 293C377 299 377 300 369 297C361 294 338 280 332 275C326 270 326 272 333 267Z" fill="#4e375f" fill-opacity="0.92"/>
+<path d="M312 234C319 241 330 245 332 251C335 258 332 269 328 276C324 282 316 287 309 293C302 299 294 307 286 310C277 314 267 314 257 314C247 313 235 309 225 306C215 303 205 301 197 295C190 289 184 276 181 268C177 260 175 253 179 247C182 240 193 234 202 228C210 223 221 217 230 215C239 213 247 216 257 216C267 215 281 211 291 214C300 217 305 228 312 234Z" fill="#5e3d70" fill-opacity="0.92"/>
+<path d="M209 257C205 261 198 264 193 265C187 265 180 262 176 260C171 258 167 256 164 253C160 250 154 246 153 240C151 235 154 228 155 223C156 217 158 213 160 208C163 204 164 200 168 197C171 195 177 194 182 192C187 191 194 189 199 190C204 191 210 195 213 199C217 204 217 211 220 216C222 221 228 225 228 230C227 234 220 239 217 244C214 248 213 254 209 257Z" fill="#5e3d70" fill-opacity="0.92"/>
+<path d="M158 214C151 217 131 227 126 231C120 234 121 233 125 234C130 234 147 234 152 234C158 233 159 234 160 231C162 228 164 217 163 214C163 211 164 211 158 214Z" fill="#986c46" fill-opacity="0.92"/>
+<path d="M240 233C247 221 272 188 281 180C291 172 291 174 295 186C298 198 303 238 303 251C303 264 303 263 293 263C282 263 250 256 242 251C233 246 233 245 240 233Z" fill="#523863" fill-opacity="0.92"/>
+<path d="M176 224C176 223 176 222 176 221C176 219 176 218 177 217C177 216 179 216 180 215C181 214 182 214 183 214C184 213 184 214 186 215C187 215 189 215 189 215C190 216 190 218 190 219C190 220 191 220 191 221C190 222 190 224 190 225C189 226 188 227 188 227C187 228 185 228 184 228C183 229 182 229 182 229C181 228 180 227 179 227C178 226 177 225 176 224Z" fill="#2d2f39" fill-opacity="0.92"/>
+</g>
+</svg>

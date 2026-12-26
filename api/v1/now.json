@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "generated": "2026-12-27T01:56:28+11:00",
+ "name": "Bao",
+ "doing": "eating",
+ "activity": "eat",
+ "place": "room",
+ "asleep": false,
+ "mood": "grumpy",
+ "mood_value": -0.393,
+ "energy": 0.419,
+ "weather": {
+  "kind": "cloudy",
+  "temp_c": 19.3,
+  "text": "It's a cloudy 19 degrees in Sydney."
+ },
+ "time": {
+  "sydney_iso": "2026-12-27T01:56:28+11:00",
+  "part_of_day": "night",
+  "season": "summer",
+  "holiday": null,
+  "birthday_today": false
+ },
+ "decorations": [
+  "christmas_tree",
+  "fairy_lights",
+  "beach_towel"
+ ],
+ "coins": 40,
+ "latest": [
+  {
+   "id": "game-26",
+   "kind": "game",
+   "title": "Boop Bird!",
+   "image": "",
+   "created": "2026-12-27"
+  },
+  {
+   "id": "blueprint-32",
+   "kind": "blueprint",
+   "title": "Rainy Train House",
+   "image": "world/blueprint-32.svg",
+   "created": "2026-12-26"
+  },
+  {
+   "id": "story-27",
+   "kind": "story",
+   "title": "A Toy Mouse Surprise",
+   "image": "",
+   "created": "2026-12-26"
+  },
+  {
+   "id": "game-25",
+   "kind": "game",
+   "title": "Boop Rain!",
+   "image": "",
+   "created": "2026-12-26"
+  },
+  {
+   "id": "blueprint-31",
+   "kind": "blueprint",
+   "title": "Festive Cricket House",
+   "image": "world/blueprint-31.svg",
+   "created": "2026-12-25"
+  },
+  {
+   "id": "comic-29",
+   "kind": "comic",
+   "title": "Learning About Christmas",
+   "image": "comics/comic-29.png",
+   "created": "2026-12-25"
+  }
+ ]
+}

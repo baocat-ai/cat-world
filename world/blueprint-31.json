@@ -1,0 +1,187 @@
+{
+ "decorations": [
+  "christmas tree",
+  "presents"
+ ],
+ "name": "Festive Cricket House",
+ "parts": [
+  {
+   "colour": "#c67c68",
+   "label": "walls",
+   "material": "wood",
+   "pos": [
+    4.28,
+    0.0,
+    4.0
+   ],
+   "rotation": 0.0,
+   "size": [
+    6.0,
+    3.0,
+    5.0
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#8e733f",
+   "label": "door",
+   "material": "wood",
+   "pos": [
+    6.21,
+    0.0,
+    6.6
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.0,
+    2.0,
+    0.2
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#bfe6f5",
+   "label": "window",
+   "material": "glass",
+   "pos": [
+    4.07,
+    1.1,
+    6.6
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.0,
+    1.0,
+    0.2
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#8e4a3a",
+   "label": "roof",
+   "material": "tiles",
+   "pos": [
+    4.28,
+    3.0,
+    4.0
+   ],
+   "rotation": 0.0,
+   "size": [
+    6.6,
+    3.25,
+    5.6
+   ],
+   "type": "wedge"
+  },
+  {
+   "colour": "#738260",
+   "label": "christmas tree",
+   "material": "wood",
+   "pos": [
+    5.55,
+    0.0,
+    2.64
+   ],
+   "rotation": 0.0,
+   "size": [
+    0.24,
+    0.36,
+    0.24
+   ],
+   "type": "cylinder"
+  },
+  {
+   "colour": "#2f7a3a",
+   "label": "christmas tree",
+   "material": "leaves",
+   "pos": [
+    5.55,
+    0.36,
+    2.64
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.44,
+    0.84,
+    1.44
+   ],
+   "type": "cone"
+  },
+  {
+   "colour": "#2f7a3a",
+   "label": "christmas tree",
+   "material": "leaves",
+   "pos": [
+    5.55,
+    1.2,
+    2.64
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.08,
+    0.72,
+    1.08
+   ],
+   "type": "cone"
+  },
+  {
+   "colour": "#2f7a3a",
+   "label": "christmas tree",
+   "material": "leaves",
+   "pos": [
+    5.55,
+    1.92,
+    2.64
+   ],
+   "rotation": 0.0,
+   "size": [
+    0.72,
+    0.6,
+    0.72
+   ],
+   "type": "cone"
+  },
+  {
+   "colour": "#f2c94c",
+   "label": "tree star",
+   "material": "paint",
+   "pos": [
+    5.55,
+    2.52,
+    2.64
+   ],
+   "rotation": 0.0,
+   "size": [
+    0.4,
+    0.4,
+    0.4
+   ],
+   "type": "sphere"
+  },
+  {
+   "colour": "#8e7d3a",
+   "label": "present",
+   "material": "paint",
+   "pos": [
+    6.43,
+    0.0,
+    3.01
+   ],
+   "rotation": 347.0,
+   "size": [
+    0.6,
+    0.5,
+    0.6
+   ],
+   "type": "box"
+  }
+ ],
+ "schema": 1,
+ "size": [
+  8,
+  8,
+  16
+ ],
+ "structure": "house",
+ "tone": "wild"
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>My Rainy Bird</title>
+<desc>A crayon picture of a bird.</desc>
+<defs><filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="533" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.3" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="1.4 0.45" numOctaves="2" seed="540" result="g"/><feColorMatrix in="g" type="luminanceToAlpha" result="ga"/><feComponentTransfer in="ga" result="gm"><feFuncA type="table" tableValues="1 1 0.95 0.61 0.31"/></feComponentTransfer><feComposite in="d" in2="gm" operator="in"/></filter><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2a1a35" stroke-width="1.6" stroke-opacity="0.55"/></pattern></defs>
+<rect x="0" y="0" width="512" height="512" fill="#fbf5e6"/>
+<g filter="url(#crayon)">
+<path d="M308 245C317 242 350 238 361 237C371 237 371 238 370 244C370 249 364 267 360 271C356 276 356 276 348 273C339 271 313 259 306 254C300 250 299 248 308 245Z" fill="#3c5346" fill-opacity="0.92"/>
+<path d="M278 293C270 298 264 307 256 308C247 308 236 302 226 299C216 296 202 296 196 290C189 285 189 273 187 267C186 260 183 257 184 250C186 244 189 234 194 227C200 221 209 212 217 210C226 208 236 215 246 215C256 215 267 211 277 213C287 215 298 223 305 227C312 232 316 235 318 242C320 248 321 259 319 265C317 272 313 275 306 280C299 285 287 288 278 293Z" fill="#466350" fill-opacity="0.92"/>
+<path d="M213 232C210 236 205 238 201 241C196 243 192 247 187 248C182 248 175 245 171 242C166 240 161 237 158 233C155 229 153 225 152 220C151 215 152 207 153 202C154 197 155 194 158 191C161 187 165 182 170 180C175 179 183 180 188 180C193 180 197 177 202 178C206 180 211 187 214 191C218 196 219 200 220 205C221 210 220 215 219 220C218 224 216 229 213 232Z" fill="#466350" fill-opacity="0.92"/>
+<path d="M142 219C137 221 120 226 116 228C112 230 113 231 117 231C122 230 137 227 143 226C148 226 149 227 150 226C150 225 148 221 147 220C146 219 147 218 142 219Z" fill="#8d694a" fill-opacity="0.92"/>
+<path d="M246 234C253 224 280 192 288 184C297 176 297 177 296 185C296 194 291 226 287 236C284 246 282 244 275 246C267 248 248 248 243 246C238 244 238 245 246 234Z" fill="#3e5748" fill-opacity="0.92"/>
+<path d="M180 195C181 195 182 197 183 197C184 198 184 198 185 199C185 200 185 202 184 203C184 204 184 205 184 205C183 206 182 207 181 207C180 208 179 208 179 208C178 208 177 208 176 208C175 208 174 208 173 207C172 206 171 205 171 204C171 203 171 202 171 201C171 200 171 199 172 198C173 198 173 197 174 197C175 196 177 196 178 196C178 195 179 195 180 195Z" fill="#2b2d35" fill-opacity="0.92"/>
+</g>
+</svg>

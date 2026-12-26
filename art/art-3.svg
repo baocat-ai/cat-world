@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>My Rainbow</title>
+<desc>A wobbly brown scribble of a rainbow.</desc>
+<defs><filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="520" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.9" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="1.4 0.45" numOctaves="2" seed="527" result="g"/><feColorMatrix in="g" type="luminanceToAlpha" result="ga"/><feComponentTransfer in="ga" result="gm"><feFuncA type="table" tableValues="1 1 0.95 0.56 0.26"/></feComponentTransfer><feComposite in="d" in2="gm" operator="in"/></filter><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2a1a35" stroke-width="1.6" stroke-opacity="0.55"/></pattern></defs>
+<rect x="0" y="0" width="512" height="512" fill="#fbf5e6"/>
+<g filter="url(#crayon)">
+<path d="M122 343C122 336 117 309 119 300C122 292 133 299 136 291C139 283 137 262 140 252C142 242 144 234 150 229C156 224 169 224 177 222C185 220 191 221 197 216C202 210 201 194 209 190C216 186 233 193 241 191C250 189 250 178 258 178C267 177 284 186 292 186C299 186 297 171 303 177C310 182 317 213 329 218C341 223 365 202 375 206C385 211 386 235 389 243C391 252 387 250 389 257C392 264 398 273 401 284C404 295 402 316 407 322C411 328 424 321 428 321" fill="none" stroke="#625854" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M131 329C131 325 131 313 131 305C131 297 127 290 129 282C132 274 138 263 145 258C152 253 167 258 171 253C176 248 169 235 172 231C175 227 181 233 189 230C197 228 214 224 221 218C228 212 229 195 234 194C239 193 238 212 250 213C262 213 294 197 303 196C313 194 304 197 309 202C313 206 328 219 333 223C338 227 332 224 337 226C342 229 354 231 364 239C373 248 389 272 394 278C400 284 397 271 397 275C396 280 393 296 391 305C388 314 384 324 383 328" fill="none" stroke="#625854" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

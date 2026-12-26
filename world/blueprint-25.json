@@ -1,0 +1,64 @@
+{
+ "name": "Misty Moon House",
+ "parts": [
+  {
+   "colour": "#787a7e",
+   "label": "walls",
+   "material": "stone",
+   "pos": [
+    4.27,
+    0.0,
+    4.0
+   ],
+   "rotation": 0.0,
+   "size": [
+    6.0,
+    3.0,
+    5.0
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#337b7f",
+   "label": "door",
+   "material": "wood",
+   "pos": [
+    3.18,
+    0.0,
+    6.6
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.0,
+    2.0,
+    0.2
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#714643",
+   "label": "roof",
+   "material": "tiles",
+   "pos": [
+    4.27,
+    3.0,
+    4.0
+   ],
+   "rotation": 0.0,
+   "size": [
+    6.6,
+    3.25,
+    5.6
+   ],
+   "type": "wedge"
+  }
+ ],
+ "schema": 1,
+ "size": [
+  8,
+  8,
+  16
+ ],
+ "structure": "house",
+ "tone": "gloomy"
+}

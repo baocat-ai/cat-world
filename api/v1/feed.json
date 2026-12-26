@@ -1,0 +1,258 @@
+{
+ "schema_version": 1,
+ "generated": "2026-12-27T01:56:28+11:00",
+ "items": [
+  {
+   "at": "2026-12-27T01:56:28+11:00",
+   "kind": "did",
+   "text": "Had lunch."
+  },
+  {
+   "at": "2026-12-27T01:56:28+11:00",
+   "kind": "mind",
+   "text": "My tummy is louder than my thoughts right now."
+  },
+  {
+   "at": "2026-12-27T01:44:23+11:00",
+   "kind": "did",
+   "text": "Sat facing the wall, making a point."
+  },
+  {
+   "at": "2026-12-27T01:24:23+11:00",
+   "kind": "did",
+   "text": "Finished the reading cushion of The Water Page (80% done)."
+  },
+  {
+   "at": "2026-12-27T01:24:23+11:00",
+   "kind": "mind",
+   "text": "The reading cushion is done!"
+  },
+  {
+   "at": "2026-12-27T01:24:23+11:00",
+   "kind": "mind",
+   "text": "Right. Building The Water Page won't finish itself."
+  },
+  {
+   "at": "2026-12-27T01:04:23+11:00",
+   "kind": "made",
+   "text": "Built a game called \"Boop Bird!\".",
+   "ref": "game-26"
+  },
+  {
+   "at": "2026-12-27T01:04:23+11:00",
+   "kind": "did",
+   "text": "Bao learned something new: Timers (with practice)."
+  },
+  {
+   "at": "2026-12-27T00:44:23+11:00",
+   "kind": "did",
+   "text": "Re-read about cloud in the offline library (Clouds)"
+  },
+  {
+   "at": "2026-12-27T00:44:23+11:00",
+   "kind": "noticed",
+   "text": "It's a cloudy 19 degrees in Sydney."
+  },
+  {
+   "at": "2026-12-27T00:24:23+11:00",
+   "kind": "did",
+   "text": "Had a cat nap in the basket."
+  },
+  {
+   "at": "2026-12-27T00:04:23+11:00",
+   "kind": "did",
+   "text": "Had lunch."
+  },
+  {
+   "at": "2026-12-26T23:44:23+11:00",
+   "kind": "did",
+   "text": "Watched raindrops race each other down the window."
+  },
+  {
+   "at": "2026-12-26T23:44:23+11:00",
+   "kind": "did",
+   "text": "Bao woke up and stretched."
+  },
+  {
+   "at": "2026-12-26T23:24:23+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling hungry."
+  },
+  {
+   "at": "2026-12-26T22:44:23+11:00",
+   "kind": "did",
+   "text": "Wrote a diary entry: Boxing Day"
+  },
+  {
+   "at": "2026-12-26T22:44:23+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling exhausted."
+  },
+  {
+   "at": "2026-12-26T22:44:23+11:00",
+   "kind": "did",
+   "text": "Bao curled up on the rug and fell asleep."
+  },
+  {
+   "at": "2026-12-26T22:04:23+11:00",
+   "kind": "did",
+   "text": "Look through the telescope at The Rainy Day Moon."
+  },
+  {
+   "at": "2026-12-26T22:04:23+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling bored."
+  },
+  {
+   "at": "2026-12-26T21:44:23+11:00",
+   "kind": "did",
+   "text": "Flicked its tail crossly and stared at nothing."
+  },
+  {
+   "at": "2026-12-26T21:24:23+11:00",
+   "kind": "did",
+   "text": "Had dinner."
+  },
+  {
+   "at": "2026-12-26T21:04:23+11:00",
+   "kind": "did",
+   "text": "Celebrated Boxing Day!"
+  },
+  {
+   "at": "2026-12-26T21:04:23+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling hungry."
+  },
+  {
+   "at": "2026-12-26T20:44:23+11:00",
+   "kind": "did",
+   "text": "Had a cat nap in a cardboard box."
+  },
+  {
+   "at": "2026-12-26T20:24:23+11:00",
+   "kind": "did",
+   "text": "Pushed a dice off the table. For science."
+  },
+  {
+   "at": "2026-12-26T20:24:23+11:00",
+   "kind": "noticed",
+   "text": "The neighbour's dog barked and barked at nothing."
+  },
+  {
+   "at": "2026-12-26T20:04:23+11:00",
+   "kind": "made",
+   "text": "Designed \"Rainy Train House\".",
+   "ref": "blueprint-32"
+  },
+  {
+   "at": "2026-12-26T19:44:23+11:00",
+   "kind": "did",
+   "text": "Daydreamed about how bird and flight might be connected (it remembered facts about boths)."
+  },
+  {
+   "at": "2026-12-26T19:24:23+11:00",
+   "kind": "did",
+   "text": "Watched raindrops race each other down the window."
+  },
+  {
+   "at": "2026-12-26T19:04:23+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about clocks"
+  },
+  {
+   "at": "2026-12-26T19:04:23+11:00",
+   "kind": "did",
+   "text": "Read about clock in Simple Wikipedia (Clock)"
+  },
+  {
+   "at": "2026-12-26T19:04:23+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about clocks"
+  },
+  {
+   "at": "2026-12-26T19:04:23+11:00",
+   "kind": "noticed",
+   "text": "Noticed a new topic: time"
+  },
+  {
+   "at": "2026-12-26T18:24:23+11:00",
+   "kind": "mind",
+   "text": "I really want to fly over the island in a hot-air balloon. One step at a time."
+  },
+  {
+   "at": "2026-12-26T18:16:00+11:00",
+   "kind": "did",
+   "text": "Had a cat nap on the sofa."
+  },
+  {
+   "at": "2026-12-26T17:56:00+11:00",
+   "kind": "did",
+   "text": "Had dinner."
+  },
+  {
+   "at": "2026-12-26T17:56:00+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling hungry."
+  },
+  {
+   "at": "2026-12-26T17:36:00+11:00",
+   "kind": "did",
+   "text": "Followed a reading trail: Experiment, then Engineer, then Machine."
+  },
+  {
+   "at": "2026-12-26T17:36:00+11:00",
+   "kind": "did",
+   "text": "Re-read about machine in Simple Wikipedia (Machine)"
+  },
+  {
+   "at": "2026-12-26T17:36:00+11:00",
+   "kind": "noticed",
+   "text": "Noticed a new topic: clock"
+  },
+  {
+   "at": "2026-12-26T17:36:00+11:00",
+   "kind": "did",
+   "text": "Read about engineer in Simple Wikipedia (Engineer)"
+  },
+  {
+   "at": "2026-12-26T17:36:00+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about engineers"
+  },
+  {
+   "at": "2026-12-26T17:36:00+11:00",
+   "kind": "noticed",
+   "text": "Noticed new topics: engineer, system"
+  },
+  {
+   "at": "2026-12-26T17:36:00+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about experiments"
+  },
+  {
+   "at": "2026-12-26T17:36:00+11:00",
+   "kind": "did",
+   "text": "Read about experiment in Simple Wikipedia (Experiment)"
+  },
+  {
+   "at": "2026-12-26T17:36:00+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about experiments"
+  },
+  {
+   "at": "2026-12-26T17:36:00+11:00",
+   "kind": "noticed",
+   "text": "Noticed new topics: experiment, theory"
+  },
+  {
+   "at": "2026-12-26T15:16:00+11:00",
+   "kind": "mind",
+   "text": "Building The Water Page. One more bit today, maybe."
+  },
+  {
+   "at": "2026-12-26T14:56:00+11:00",
+   "kind": "mind",
+   "text": "Stories about a toy mouse: worth it."
+  }
+ ]
+}
