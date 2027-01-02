@@ -1,0 +1,258 @@
+{
+ "schema_version": 1,
+ "generated": "2027-01-03T02:25:43+11:00",
+ "items": [
+  {
+   "at": "2027-01-03T02:25:43+11:00",
+   "kind": "did",
+   "text": "Had a long snooze on the sofa."
+  },
+  {
+   "at": "2027-01-03T02:25:43+11:00",
+   "kind": "mind",
+   "text": "I read about holidays today. Then I got too tired to draw my rain picture. Maybe I will just chirp at birds with a friend."
+  },
+  {
+   "at": "2027-01-03T02:08:58+11:00",
+   "kind": "did",
+   "text": "Had lunch."
+  },
+  {
+   "at": "2027-01-03T02:08:58+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling sleepy."
+  },
+  {
+   "at": "2027-01-03T01:48:58+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling bored."
+  },
+  {
+   "at": "2027-01-03T01:28:58+11:00",
+   "kind": "did",
+   "text": "Thought about the time it got distracted by a shiny thing while trying to nap in the branches, and decided to be more careful next time."
+  },
+  {
+   "at": "2027-01-03T01:08:58+11:00",
+   "kind": "did",
+   "text": "Pushed a spoon off the table. For science."
+  },
+  {
+   "at": "2027-01-03T00:48:58+11:00",
+   "kind": "did",
+   "text": "Write a story in the nook at The Water Page."
+  },
+  {
+   "at": "2027-01-03T00:48:58+11:00",
+   "kind": "did",
+   "text": "Achieved a goal: get really good at reading!"
+  },
+  {
+   "at": "2027-01-03T00:28:58+11:00",
+   "kind": "noticed",
+   "text": "It's a clear night and 20 degrees in Sydney."
+  },
+  {
+   "at": "2027-01-03T00:08:58+11:00",
+   "kind": "did",
+   "text": "Daydreamed about how dog and water might be connected (it remembered facts about boths)."
+  },
+  {
+   "at": "2027-01-02T23:48:58+11:00",
+   "kind": "bought",
+   "text": "Bought a chicken dinner for 5 coins."
+  },
+  {
+   "at": "2027-01-02T23:48:58+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling hungry."
+  },
+  {
+   "at": "2027-01-02T23:28:58+11:00",
+   "kind": "made",
+   "text": "Wrote \"The Day Bao Found the Moon\".",
+   "ref": "story-31"
+  },
+  {
+   "at": "2027-01-02T23:28:58+11:00",
+   "kind": "did",
+   "text": "Bao woke up early, full of beans."
+  },
+  {
+   "at": "2027-01-02T22:28:58+11:00",
+   "kind": "did",
+   "text": "Wrote a diary entry: The day of the holiday"
+  },
+  {
+   "at": "2027-01-02T22:28:58+11:00",
+   "kind": "did",
+   "text": "Bao curled up on the sofa and went to sleep."
+  },
+  {
+   "at": "2027-01-02T22:08:58+11:00",
+   "kind": "did",
+   "text": "Tried to look at the stars, but clouds were in the way."
+  },
+  {
+   "at": "2027-01-02T21:48:58+11:00",
+   "kind": "did",
+   "text": "Re-read about orchestra in the offline library (Orchestra)"
+  },
+  {
+   "at": "2027-01-02T21:48:58+11:00",
+   "kind": "noticed",
+   "text": "Noticed a new topic: sydney opera house"
+  },
+  {
+   "at": "2027-01-02T21:28:58+11:00",
+   "kind": "did",
+   "text": "Had a cat nap on the sofa."
+  },
+  {
+   "at": "2027-01-02T21:08:58+11:00",
+   "kind": "did",
+   "text": "Watched the clouds drift over Sydney."
+  },
+  {
+   "at": "2027-01-02T20:48:58+11:00",
+   "kind": "did",
+   "text": "Draw a map of the stars at The Rainy Day Moon."
+  },
+  {
+   "at": "2027-01-02T20:48:58+11:00",
+   "kind": "noticed",
+   "text": "Flying foxes flapped across the sky at dusk."
+  },
+  {
+   "at": "2027-01-02T20:28:58+11:00",
+   "kind": "did",
+   "text": "Write a story in the nook at The Water Page."
+  },
+  {
+   "at": "2027-01-02T20:08:58+11:00",
+   "kind": "did",
+   "text": "Had dinner."
+  },
+  {
+   "at": "2027-01-02T19:48:58+11:00",
+   "kind": "did",
+   "text": "Nap in the branches at The Sydney Acorn."
+  },
+  {
+   "at": "2027-01-02T19:28:58+11:00",
+   "kind": "did",
+   "text": "Read about holiday in Simple Wikipedia (Holiday)"
+  },
+  {
+   "at": "2027-01-02T19:28:58+11:00",
+   "kind": "noticed",
+   "text": "Learned something new about holidays"
+  },
+  {
+   "at": "2027-01-02T19:28:58+11:00",
+   "kind": "noticed",
+   "text": "The cicadas started singing - SO loud!"
+  },
+  {
+   "at": "2027-01-02T18:48:58+11:00",
+   "kind": "mind",
+   "text": "I keep thinking about something I read: Temperature tells us how hot or cold something is, and my body can feel the difference."
+  },
+  {
+   "at": "2027-01-02T18:27:27+11:00",
+   "kind": "did",
+   "text": "Had a long snooze on the sofa."
+  },
+  {
+   "at": "2027-01-02T17:47:27+11:00",
+   "kind": "did",
+   "text": "Had dinner."
+  },
+  {
+   "at": "2027-01-02T17:47:27+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling hungry."
+  },
+  {
+   "at": "2027-01-02T17:27:27+11:00",
+   "kind": "mind",
+   "text": "Finally finished a comic about my tail I'd left in my room."
+  },
+  {
+   "at": "2027-01-02T17:27:27+11:00",
+   "kind": "made",
+   "text": "Made a comic called \"Learning About Tail\".",
+   "ref": "comic-32"
+  },
+  {
+   "at": "2027-01-02T17:27:27+11:00",
+   "kind": "did",
+   "text": "Bao woke up early, full of beans."
+  },
+  {
+   "at": "2027-01-02T16:27:27+11:00",
+   "kind": "felt",
+   "text": "Bao is feeling sleepy."
+  },
+  {
+   "at": "2027-01-02T16:27:27+11:00",
+   "kind": "did",
+   "text": "Bao curled up on the windowsill and fell asleep."
+  },
+  {
+   "at": "2027-01-02T16:07:27+11:00",
+   "kind": "did",
+   "text": "Watched the clouds drift over Sydney."
+  },
+  {
+   "at": "2027-01-02T15:27:27+11:00",
+   "kind": "did",
+   "text": "Groomed its fur until it was perfectly fluffy."
+  },
+  {
+   "at": "2027-01-02T15:07:27+11:00",
+   "kind": "did",
+   "text": "Check the rain gauge at The Curious Cloud."
+  },
+  {
+   "at": "2027-01-02T14:47:27+11:00",
+   "kind": "did",
+   "text": "Had an afternoon snack."
+  },
+  {
+   "at": "2027-01-02T14:27:27+11:00",
+   "kind": "did",
+   "text": "Explored the bathroom and got curious about water."
+  },
+  {
+   "at": "2027-01-02T14:07:27+11:00",
+   "kind": "did",
+   "text": "Watched the clouds drift over Sydney."
+  },
+  {
+   "at": "2027-01-02T13:07:27+11:00",
+   "kind": "did",
+   "text": "Had a long snooze on the sofa."
+  },
+  {
+   "at": "2027-01-02T12:47:27+11:00",
+   "kind": "did",
+   "text": "Had lunch."
+  },
+  {
+   "at": "2027-01-02T11:47:27+11:00",
+   "kind": "mind",
+   "text": "I like drawings about a cardboard box, quietly."
+  },
+  {
+   "at": "2027-01-02T11:47:27+11:00",
+   "kind": "mind",
+   "text": "I really want to learn about birds. One step at a time."
+  },
+  {
+   "at": "2027-01-02T08:36:08+11:00",
+   "kind": "mind",
+   "text": "The lots of tiny rooms are done!"
+  }
+ ]
+}

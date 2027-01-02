@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>My Rain</title>
+<desc>A crayon picture of rain, with a balloon.</desc>
+<defs><filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="522" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="1.4 0.45" numOctaves="2" seed="529" result="g"/><feColorMatrix in="g" type="luminanceToAlpha" result="ga"/><feComponentTransfer in="ga" result="gm"><feFuncA type="table" tableValues="1 1 0.95 0.59 0.29"/></feComponentTransfer><feComposite in="d" in2="gm" operator="in"/></filter><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2a1a35" stroke-width="1.6" stroke-opacity="0.55"/></pattern></defs>
+<rect x="0" y="0" width="512" height="512" fill="#fbf5e6"/>
+<g filter="url(#crayon)">
+<path d="M143 93C143 95 146 100 146 106C147 111 145 122 144 126" fill="none" stroke="#2d2f37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M154 70C155 72 156 75 155 77C155 80 154 81 152 82C151 84 150 86 148 87C147 88 146 89 144 89C143 90 141 91 140 90C138 90 138 87 137 85C135 84 133 82 133 80C132 79 132 77 132 75C133 73 134 70 135 69C136 67 136 66 137 64C138 63 139 61 141 60C142 60 145 61 146 62C148 63 148 64 149 65C151 67 153 68 154 70Z" fill="#5c524f" fill-opacity="0.92"/>
+<path d="M143 92C143 93 144 93 144 93C144 92 144 92 144 92C144 92 146 90 146 90C146 90 146 89 146 90C145 90 144 91 143 92C143 92 143 92 143 92Z" fill="#5c524f" fill-opacity="0.92"/>
+<path d="M148 264C147 269 142 285 141 297C139 308 140 318 138 330C136 343 131 364 130 371" fill="none" stroke="#4b6e94" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M218 278C218 283 215 301 214 310C214 318 217 318 215 327C214 336 205 357 203 363" fill="none" stroke="#4b6e94" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M291 270C290 274 287 285 287 296C287 308 289 330 288 342C287 353 281 362 279 366" fill="none" stroke="#4b6e94" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M365 274C364 279 360 294 359 303C358 311 359 318 360 327C361 336 364 353 364 359" fill="none" stroke="#4b6e94" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M161 263C156 259 152 255 149 248C146 242 144 233 143 226C143 219 143 210 146 204C149 199 153 194 159 191C165 187 176 187 182 184C189 182 193 174 200 176C206 177 216 186 222 191C228 197 232 203 235 209C237 216 237 222 236 229C236 235 236 242 233 249C231 255 227 262 221 266C215 271 206 275 199 276C192 277 187 276 180 274C174 272 167 268 161 263Z" fill="#737c88" fill-opacity="0.92"/>
+<path d="M210 227C201 221 187 216 183 208C178 200 182 187 184 178C185 168 187 161 192 152C196 143 203 127 211 122C219 117 230 123 239 122C248 122 256 120 265 121C274 122 286 125 293 131C300 136 304 147 307 156C310 165 312 173 313 183C313 192 312 203 309 212C306 220 302 227 295 234C288 241 274 251 265 253C255 255 246 251 237 247C228 243 219 234 210 227Z" fill="#737c88" fill-opacity="0.92"/>
+<path d="M276 238C273 232 273 225 273 219C274 212 275 204 279 198C282 192 288 186 293 183C299 179 305 179 312 177C319 175 329 170 335 172C341 174 344 182 348 188C353 193 359 196 362 203C366 209 371 219 370 226C370 233 364 240 360 245C357 251 354 253 348 257C343 261 333 266 326 268C319 271 312 271 306 270C299 268 295 263 290 258C285 253 279 245 276 238Z" fill="#737c88" fill-opacity="0.92"/>
+</g>
+</svg>

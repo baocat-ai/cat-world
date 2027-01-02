@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Ball of Yarn Day</title>
+<desc>A crayon picture of a ball of yarn, with a cloud.</desc>
+<defs><filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="461" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="1.4 0.45" numOctaves="2" seed="468" result="g"/><feColorMatrix in="g" type="luminanceToAlpha" result="ga"/><feComponentTransfer in="ga" result="gm"><feFuncA type="table" tableValues="1 1 0.95 0.61 0.31"/></feComponentTransfer><feComposite in="d" in2="gm" operator="in"/></filter><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2a1a35" stroke-width="1.6" stroke-opacity="0.55"/></pattern></defs>
+<rect x="0" y="0" width="512" height="512" fill="#fbf5e6"/>
+<g filter="url(#crayon)">
+<path d="M47 79C45 79 44 78 43 78C42 77 41 76 40 75C39 74 38 72 38 71C37 69 38 67 38 66C39 64 40 62 41 61C42 60 42 59 44 59C45 58 48 58 49 59C51 59 52 61 54 61C55 62 57 63 58 64C59 65 59 67 60 68C60 70 59 71 59 73C58 74 57 75 56 76C55 77 53 79 52 80C50 80 48 80 47 79Z" fill="#6f7884" fill-opacity="0.92"/>
+<path d="M60 77C58 77 56 76 54 74C53 73 52 70 50 68C49 67 48 65 47 63C47 61 49 59 49 56C50 54 50 51 51 50C53 48 56 48 58 47C60 46 63 46 65 46C67 47 69 49 71 50C72 51 74 52 75 54C76 56 77 59 77 61C78 63 79 65 78 66C77 68 73 71 71 73C70 74 69 73 67 74C65 75 62 77 60 77Z" fill="#6f7884" fill-opacity="0.92"/>
+<path d="M75 59C76 58 77 57 79 57C80 57 81 59 83 60C84 61 85 63 86 64C87 65 88 66 88 67C88 69 88 71 88 72C87 74 85 75 84 76C83 77 83 78 82 78C80 79 78 80 77 80C75 80 73 80 72 79C71 78 69 76 69 75C68 73 68 71 68 70C68 68 67 67 67 66C68 64 69 62 70 61C71 60 74 60 75 59Z" fill="#6f7884" fill-opacity="0.92"/>
+<path d="M325 334C335 339 367 362 388 365C409 368 439 355 449 352" fill="none" stroke="#7b5f3d" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M241 146C257 146 271 157 285 162C299 167 312 167 325 176C338 184 357 199 362 213C366 228 357 245 354 261C350 278 349 298 342 311C335 325 326 335 313 343C300 351 279 356 264 358C249 359 236 356 222 351C208 346 192 337 180 327C167 318 151 308 146 293C142 279 150 257 153 241C156 226 159 212 166 199C172 186 179 171 191 162C204 153 226 146 241 146Z" fill="#7b5f3d" fill-opacity="0.92"/>
+<path d="M211 256C213 254 219 246 225 242C231 238 239 235 247 233C256 231 267 229 276 228C285 227 294 226 304 227C313 228 323 229 332 232C340 234 349 241 353 243" fill="none" stroke="#5e4c37" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210 258C213 257 223 251 231 248C239 246 250 244 259 243C268 242 278 241 287 242C296 243 307 245 315 247C323 250 331 253 338 257C344 261 350 269 352 272" fill="none" stroke="#5e4c37" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

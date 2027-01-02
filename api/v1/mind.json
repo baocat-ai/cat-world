@@ -1,0 +1,621 @@
+{
+ "schema_version": 1,
+ "generated": "2027-01-03T02:25:43+11:00",
+ "name": "Bao",
+ "goals": [
+  {
+   "what": "learn about birds",
+   "why": "because bird keeps popping into my head",
+   "kind": "learn",
+   "progress": 0
+  },
+  {
+   "what": "save up for model railway",
+   "why": "I really want model railway",
+   "kind": "save_up",
+   "progress": 0.538
+  },
+  {
+   "what": "finish my project: paint a giant picture of clouds",
+   "why": "I love cloud so much",
+   "kind": "make",
+   "progress": 0.4
+  }
+ ],
+ "dream": null,
+ "wants": [
+  "Model Railway"
+ ],
+ "worries": [
+  "I'm a bit bored.",
+  "I'm feeling a bit lonely."
+ ],
+ "interests": [
+  {
+   "topic": "cloud",
+   "strength": 0.921
+  },
+  {
+   "topic": "rain",
+   "strength": 0.879
+  },
+  {
+   "topic": "bird",
+   "strength": 0.81
+  },
+  {
+   "topic": "insect",
+   "strength": 0.729
+  },
+  {
+   "topic": "hot air balloon",
+   "strength": 0.606
+  },
+  {
+   "topic": "moon",
+   "strength": 0.557
+  },
+  {
+   "topic": "dog",
+   "strength": 0.533
+  },
+  {
+   "topic": "water",
+   "strength": 0.52
+  }
+ ],
+ "obsession": "cloud",
+ "saving_for": {
+  "id": "model_railway",
+  "label": "Model Railway",
+  "target": 65,
+  "have": 30,
+  "progress": 0.462
+ },
+ "projects": [
+  {
+   "title": "Paint a giant picture of clouds",
+   "progress": 0.4,
+   "next_step": "plan the colours and every detail"
+  }
+ ],
+ "brain": {
+  "needs": {
+   "food": 0.811,
+   "energy": 0.674,
+   "fun": 0.133,
+   "social": 0,
+   "comfort": 1,
+   "learning": 0.552
+  },
+  "dials": {
+   "energy": 0.635,
+   "mood": 0.387
+  },
+  "mood": {
+   "label": "sleepy",
+   "valence": -0.428,
+   "arousal": 0.372,
+   "feelings": [
+    {
+     "name": "pride",
+     "amount": 0.273
+    },
+    {
+     "name": "boredom",
+     "amount": 0.271
+    },
+    {
+     "name": "joy",
+     "amount": 0.168
+    },
+    {
+     "name": "annoyance",
+     "amount": 0.11
+    }
+   ]
+  },
+  "deciding_now": {
+   "chose": "sleep",
+   "because": "I'm going to sleep, because I'm sleepy and it went well last time.",
+   "at": "2027-01-03T02:25:43.741366+11:00",
+   "options": [
+    {
+     "action": "sleep",
+     "label": "sleeping",
+     "score": 1.304,
+     "parts": {
+      "bias": 0.036,
+      "learned": 0.235,
+      "mood": 0.032,
+      "need": 0.759,
+      "noise": 0.018,
+      "novelty": 0.03,
+      "personality": 0.194
+     },
+     "reasons": [
+      "I'm sleepy",
+      "it went well last time",
+      "I'm a lazy cat"
+     ],
+     "against": []
+    },
+    {
+     "action": "nap",
+     "label": "having a cat nap",
+     "score": 1.039,
+     "parts": {
+      "bias": 0.1,
+      "learned": 0.181,
+      "mood": 0.032,
+      "need": 0.307,
+      "noise": 0.02,
+      "novelty": 0.038,
+      "personality": 0.361
+     },
+     "reasons": [
+      "I'm a lazy cat",
+      "I'm sleepy",
+      "it went well last time",
+      "it fits my plans and routine right now"
+     ],
+     "against": []
+    },
+    {
+     "action": "check_sales",
+     "label": "checking its shop",
+     "score": 0.662,
+     "parts": {
+      "bias": 0.38,
+      "learned": 0.039,
+      "mood": 0.0,
+      "need": 0.223,
+      "noise": -0.079,
+      "novelty": 0.056,
+      "personality": 0.042
+     },
+     "reasons": [
+      "it fits my plans and routine right now",
+      "I wonder if anyone liked my things",
+      "I haven't done it for a while"
+     ],
+     "against": []
+    },
+    {
+     "action": "watch_window",
+     "label": "watching out the window",
+     "score": 0.629,
+     "parts": {
+      "bias": 0.081,
+      "learned": 0.049,
+      "mood": -0.019,
+      "need": 0.217,
+      "noise": -0.069,
+      "novelty": 0.04,
+      "personality": 0.329
+     },
+     "reasons": [
+      "I'm a curious cat",
+      "I'm bored",
+      "it fits my plans and routine right now"
+     ],
+     "against": []
+    },
+    {
+     "action": "nap_in_the_branches",
+     "label": "nap in the branches",
+     "score": 0.544,
+     "parts": {
+      "bias": 0.015,
+      "learned": 0.162,
+      "mood": 0.0,
+      "need": 0.316,
+      "noise": 0.002,
+      "novelty": 0.048,
+      "personality": 0.0
+     },
+     "reasons": [
+      "I'm sleepy",
+      "it went well last time"
+     ],
+     "against": []
+    },
+    {
+     "action": "laze_in_spot",
+     "label": "lazing about",
+     "score": 0.514,
+     "parts": {
+      "bias": 0.099,
+      "learned": 0.065,
+      "mood": 0.032,
+      "need": 0.065,
+      "noise": -0.091,
+      "novelty": 0.121,
+      "personality": 0.222
+     },
+     "reasons": [
+      "I'm a lazy cat",
+      "I haven't done it for a while",
+      "it fits my plans and routine right now",
+      "it went well last time"
+     ],
+     "against": []
+    }
+   ]
+  },
+  "recent_decisions": [
+   {
+    "at": "2027-01-03T02:25:43+11:00",
+    "chose": "sleep",
+    "because": "I'm going to sleep, because I'm sleepy and it went well last time."
+   },
+   {
+    "at": "2027-01-03T02:08:58+11:00",
+    "chose": "eat",
+    "because": "I'm going to eat, because I'm hungry and it went well last time."
+   },
+   {
+    "at": "2027-01-03T01:48:58+11:00",
+    "chose": "read",
+    "because": "I want to know everything about clouds, and I'm a curious cat. So: read. Not sure about reading yet."
+   },
+   {
+    "at": "2027-01-03T01:28:58+11:00",
+    "chose": "reflect",
+    "because": "Time to reflect. I haven't done it for a while."
+   },
+   {
+    "at": "2027-01-03T01:08:58+11:00",
+    "chose": "knock_things_over",
+    "because": "Time to knock things over. I'm bored."
+   },
+   {
+    "at": "2027-01-03T00:48:58+11:00",
+    "chose": "write_in_the_nook",
+    "because": "Time to write a story in the nook at The Water Page. I made The Water Page myself."
+   }
+  ]
+ },
+ "values": [
+  "making things",
+  "adventure",
+  "fairness"
+ ],
+ "pulls": [
+  {
+   "kind": "work",
+   "text": "finish a song about dogs",
+   "weight": 0.5,
+   "opened": "2027-01-03"
+  },
+  {
+   "kind": "work",
+   "text": "finish The Windy Burrow",
+   "weight": 0.379,
+   "opened": "2027-01-01"
+  },
+  {
+   "kind": "want",
+   "text": "make a drawing about rain",
+   "weight": 0.357,
+   "opened": "2027-01-02"
+  },
+  {
+   "kind": "want",
+   "text": "know everything about clouds",
+   "weight": 0.351,
+   "opened": "2026-11-17"
+  },
+  {
+   "kind": "want",
+   "text": "know everything about rain",
+   "weight": 0.328,
+   "opened": "2026-11-15"
+  },
+  {
+   "kind": "work",
+   "text": "try a song again",
+   "weight": 0.303,
+   "opened": "2027-01-01"
+  },
+  {
+   "kind": "want",
+   "text": "know everything about birds",
+   "weight": 0.302,
+   "opened": "2026-11-26"
+  },
+  {
+   "kind": "want",
+   "text": "make a bird drawing about birds",
+   "weight": 0.285,
+   "opened": "2027-01-02"
+  }
+ ],
+ "beliefs": [
+  {
+   "text": "people like my drawings",
+   "evidence": 31,
+   "since": "2026-11-12"
+  },
+  {
+   "text": "making blueprints cheers me up",
+   "evidence": 29,
+   "since": "2026-11-11"
+  },
+  {
+   "text": "making drawings cheers me up",
+   "evidence": 29,
+   "since": "2026-11-12"
+  },
+  {
+   "text": "people like my comics",
+   "evidence": 26,
+   "since": "2026-11-19"
+  },
+  {
+   "text": "people like my blueprints",
+   "evidence": 25,
+   "since": "2026-11-15"
+  },
+  {
+   "text": "making games cheers me up",
+   "evidence": 25,
+   "since": "2026-11-15"
+  },
+  {
+   "text": "I get there in the end",
+   "evidence": 20,
+   "since": "2026-11-11"
+  },
+  {
+   "text": "making stories cheers me up",
+   "evidence": 19,
+   "since": "2026-11-11"
+  },
+  {
+   "text": "people like my stories",
+   "evidence": 18,
+   "since": "2026-11-17"
+  },
+  {
+   "text": "making comics cheers me up",
+   "evidence": 18,
+   "since": "2026-11-17"
+  }
+ ],
+ "verdicts": [
+  {
+   "about": "drawings",
+   "line": "Drawings are one of my best things.",
+   "score": 0.834,
+   "visits": 28,
+   "since": "2026-11-29"
+  },
+  {
+   "about": "rain drawings",
+   "line": "Rain drawings: worth it.",
+   "score": 0.722,
+   "visits": 6,
+   "since": "2026-11-29"
+  },
+  {
+   "about": "bird drawings",
+   "line": "Bird drawings: yes. Always yes.",
+   "score": 0.669,
+   "visits": 4,
+   "since": "2026-12-07"
+  },
+  {
+   "about": "outings",
+   "line": "Outings: nope.",
+   "score": -0.492,
+   "visits": 19,
+   "since": "2026-11-10"
+  },
+  {
+   "about": "zoomies",
+   "line": "I tried zoomies. Hmm.",
+   "score": -0.489,
+   "visits": 9,
+   "since": "2026-11-15"
+  },
+  {
+   "about": "shopping",
+   "line": "Shopping is one of my best things.",
+   "score": 0.8,
+   "visits": 1,
+   "since": "2027-01-02"
+  },
+  {
+   "about": "games",
+   "line": "Games are good. I'd do it again.",
+   "score": 0.465,
+   "visits": 30,
+   "since": "2026-11-13"
+  },
+  {
+   "about": "blueprints",
+   "line": "Blueprints are a mixed bag for me.",
+   "score": 0.459,
+   "visits": 35,
+   "since": "2026-11-11"
+  },
+  {
+   "about": "watching the window",
+   "line": "Watching the window: worth it.",
+   "score": 0.433,
+   "visits": 93,
+   "since": "2026-11-11"
+  },
+  {
+   "about": "The Rainy Day Moon",
+   "line": "The Rainy Day Moon is good. I'd do it again.",
+   "score": 0.429,
+   "visits": 53,
+   "since": "2026-12-13"
+  }
+ ],
+ "promises": [],
+ "unfinished": [
+  {
+   "place": "bug_hotel",
+   "place_name": "The Windy Burrow",
+   "what": "building The Windy Burrow",
+   "since": "2026-12-29"
+  },
+  {
+   "place": "room",
+   "place_name": "My room",
+   "what": "a song about dogs",
+   "since": "2027-01-01"
+  }
+ ],
+ "reading_trails": [
+  {
+   "at": "2027-01-02T19:28:58+11:00",
+   "source": "Simple English Wikipedia",
+   "steps": [
+    {
+     "title": "Holiday",
+     "why": "I wanted to try something new: Holiday"
+    }
+   ],
+   "facts": [
+    "A holiday is a regularly reoccurring festive day.",
+    "The word \"holiday\" is derived from the words \"holy\" and \"day."
+   ]
+  },
+  {
+   "at": "2027-01-02T12:07:27+11:00",
+   "source": "Simple English Wikipedia",
+   "steps": [
+    {
+     "title": "Ice pellets",
+     "why": "I wanted to try something new: hail"
+    }
+   ],
+   "facts": [
+    "Large ice pellets are called hailstones.",
+    "They are a type of frozen precipitation, little balls of ice."
+   ]
+  },
+  {
+   "at": "2027-01-02T09:16:08+11:00",
+   "source": "Simple English Wikipedia",
+   "steps": [
+    {
+     "title": "Temperature",
+     "why": "I wanted to learn about temperature for a goal"
+    }
+   ],
+   "facts": [
+    "Temperature tells us how hot or cold something is, and my body can feel the difference!",
+    "Scientists use kelvins to measure temperature because this special scale never goes below zero."
+   ]
+  },
+  {
+   "at": "2027-01-01T23:57:01+11:00",
+   "source": "Simple English Wikipedia",
+   "steps": [
+    {
+     "title": "New Year's Day",
+     "why": "I wanted to learn about new year for a goal"
+    }
+   ],
+   "facts": [
+    "It was made to welcome the new year.",
+    "New Year's Day is a holiday in many countries."
+   ]
+  }
+ ],
+ "thoughts": [
+  {
+   "at": "2027-01-03T02:25:43+11:00",
+   "text": "I read about holidays today. Then I got too tired to draw my rain picture. Maybe I will just chirp at birds with a friend.",
+   "wonder": ""
+  },
+  {
+   "at": "2027-01-02T18:48:58+11:00",
+   "text": "I keep thinking about something I read: Temperature tells us how hot or cold something is, and my body can feel the difference.",
+   "wonder": ""
+  },
+  {
+   "at": "2027-01-02T11:47:27+11:00",
+   "text": "I really want to learn about birds. One step at a time.",
+   "wonder": ""
+  },
+  {
+   "at": "2027-01-02T05:56:08+11:00",
+   "text": "Cloud again. I can't help it.",
+   "wonder": "what temperature is all about"
+  }
+ ],
+ "wishes": {
+  "open": [
+   {
+    "id": 3,
+    "thing": "a giant rainbow cat tower",
+    "why": "I need a super tall spot to sit high above the island and look majestic in the clouds.",
+    "where": "on my island",
+    "status": "open",
+    "status_words": "wished for",
+    "kind": "needs making"
+   },
+   {
+    "id": 4,
+    "thing": "a bird bath",
+    "why": "So the birds have somewhere to splash. I promise I will only watch.",
+    "where": "in the garden",
+    "status": "open",
+    "status_words": "wished for",
+    "kind": "needs making"
+   },
+   {
+    "id": 5,
+    "thing": "an outdoor painting wall",
+    "why": "So I can paint the waves while they are still moving.",
+    "where": "by the sea",
+    "status": "open",
+    "status_words": "wished for",
+    "kind": "needs making"
+   }
+  ],
+  "came_true": [
+   {
+    "id": 6,
+    "thing": "a hot-air balloon",
+    "why": "It's the last thing I need for my big dream of flying over the island.",
+    "where": "on the big hill",
+    "status": "came_true",
+    "status_words": "came true!",
+    "kind": "needs making"
+   },
+   {
+    "id": 2,
+    "thing": "a tree swing",
+    "why": "So I can swing high and pretend I'm flying.",
+    "where": "under the biggest tree",
+    "status": "came_true",
+    "status_words": "came true!",
+    "kind": "needs making"
+   },
+   {
+    "id": 1,
+    "thing": "a statue of me",
+    "why": "So the frogs remember me when I nap.",
+    "where": "by the pond",
+    "status": "came_true",
+    "status_words": "came true!",
+    "kind": "needs making"
+   }
+  ]
+ },
+ "big_dream": {
+  "came_true": [
+   {
+    "what": "fly over the island in a hot-air balloon",
+    "at": "2026-12-28T11:35:37.779207+11:00"
+   }
+  ]
+ }
+}

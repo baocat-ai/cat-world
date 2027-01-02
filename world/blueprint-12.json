@@ -1,0 +1,64 @@
+{
+ "name": "Zany Bird House",
+ "parts": [
+  {
+   "colour": "#738260",
+   "label": "walls",
+   "material": "wood",
+   "pos": [
+    3.0,
+    0.0,
+    2.5
+   ],
+   "rotation": 2.0,
+   "size": [
+    5.0,
+    3.0,
+    3.0
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#87756b",
+   "label": "door",
+   "material": "wood",
+   "pos": [
+    4.66,
+    0.0,
+    4.1
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.0,
+    2.0,
+    0.2
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#8e4a3a",
+   "label": "roof",
+   "material": "tiles",
+   "pos": [
+    3.0,
+    3.0,
+    2.5
+   ],
+   "rotation": 0.0,
+   "size": [
+    5.6,
+    2.75,
+    3.6
+   ],
+   "type": "wedge"
+  }
+ ],
+ "schema": 1,
+ "size": [
+  6,
+  5,
+  16
+ ],
+ "structure": "house",
+ "tone": "wild"
+}

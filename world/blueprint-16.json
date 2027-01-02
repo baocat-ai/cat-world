@@ -1,0 +1,64 @@
+{
+ "name": "Misty Wombat House",
+ "parts": [
+  {
+   "colour": "#787a7e",
+   "label": "walls",
+   "material": "stone",
+   "pos": [
+    3.0,
+    0.0,
+    2.5
+   ],
+   "rotation": 354.7,
+   "size": [
+    5.0,
+    3.0,
+    3.0
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#70564b",
+   "label": "door",
+   "material": "wood",
+   "pos": [
+    4.6,
+    0.0,
+    4.1
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.0,
+    2.0,
+    0.2
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#714643",
+   "label": "roof",
+   "material": "tiles",
+   "pos": [
+    3.0,
+    3.0,
+    2.5
+   ],
+   "rotation": 0.0,
+   "size": [
+    5.6,
+    2.75,
+    3.6
+   ],
+   "type": "wedge"
+  }
+ ],
+ "schema": 1,
+ "size": [
+  6,
+  5,
+  16
+ ],
+ "structure": "house",
+ "tone": "gloomy"
+}

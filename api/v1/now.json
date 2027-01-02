@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "generated": "2027-01-03T02:25:43+11:00",
+ "name": "Bao",
+ "doing": "sleeping",
+ "activity": "sleep",
+ "place": "room",
+ "asleep": false,
+ "mood": "sleepy",
+ "mood_value": -0.428,
+ "energy": 0.674,
+ "weather": {
+  "kind": "clear",
+  "temp_c": 18.9,
+  "text": "It's a clear night and 19 degrees in Sydney."
+ },
+ "time": {
+  "sydney_iso": "2027-01-03T02:25:43+11:00",
+  "part_of_day": "night",
+  "season": "summer",
+  "holiday": null,
+  "birthday_today": false
+ },
+ "decorations": [
+  "christmas_tree",
+  "fairy_lights",
+  "beach_towel"
+ ],
+ "coins": 30,
+ "latest": [
+  {
+   "id": "story-31",
+   "kind": "story",
+   "title": "The Day Bao Found the Moon",
+   "image": "",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "comic-32",
+   "kind": "comic",
+   "title": "Learning About Tail",
+   "image": "comics/comic-32.png",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "art-32",
+   "kind": "art",
+   "title": "My Grey Cardboard Box",
+   "image": "art/art-32.png",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "blueprint-35",
+   "kind": "blueprint",
+   "title": "Rainy Hot Air Balloon House",
+   "image": "world/blueprint-35.svg",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "game-29",
+   "kind": "game",
+   "title": "Click Bird!",
+   "image": "",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "story-30",
+   "kind": "story",
+   "title": "The Day Bao Found the New Year",
+   "image": "",
+   "created": "2027-01-01"
+  }
+ ]
+}

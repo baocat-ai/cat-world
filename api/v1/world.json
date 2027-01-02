@@ -1,0 +1,296 @@
+{
+ "schema_version": 2,
+ "generated": "2027-01-03T02:25:43+11:00",
+ "cat": {
+  "name": "Bao",
+  "look": {
+   "body": "#F28C28",
+   "belly": "#FFF1D6",
+   "outline": "#3B1F4A",
+   "ears": "#FF7A8A",
+   "eyes": "#1FA59A",
+   "tail_tip": "#3B1F4A"
+  },
+  "mood": "sleepy",
+  "energy": 0.674,
+  "mood_value": -0.428,
+  "doing": "sleeping",
+  "place": "room",
+  "asleep": false,
+  "wearing": [],
+  "activity_spot": "bed"
+ },
+ "time": {
+  "sydney_iso": "2027-01-03T02:25:43+11:00",
+  "part_of_day": "night",
+  "season": "summer",
+  "holiday": null,
+  "birthday_today": false
+ },
+ "weather": {
+  "kind": "clear",
+  "temp_c": 18.9
+ },
+ "decorations": [
+  "christmas_tree",
+  "fairy_lights",
+  "beach_towel"
+ ],
+ "room": {
+  "items": [
+   {
+    "id": "feather_wand",
+    "kind": "toy:feather_wand",
+    "label": "Feather Wand"
+   },
+   {
+    "id": "toy_train",
+    "kind": "toy:toy_train",
+    "label": "Wind-up Toy Train"
+   }
+  ]
+ },
+ "gallery": {
+  "hung": [
+   {
+    "id": "comic-25",
+    "title": "The Duet",
+    "image": "comics/comic-25.png",
+    "note": "Rain is my favourite thing to draw."
+   },
+   {
+    "id": "art-10",
+    "title": "Bird!!",
+    "image": "art/art-10.png",
+    "note": "Anything with clouds in it makes me purr."
+   },
+   {
+    "id": "art-26",
+    "title": "Big Insect",
+    "image": "art/art-26.png",
+    "note": "My insect picture! It goes well on this wall."
+   },
+   {
+    "id": "art-18",
+    "title": "My Lonely Cloud",
+    "image": "art/art-18.png",
+    "note": "I can't stop thinking about clouds."
+   },
+   {
+    "id": "comic-17",
+    "title": "Dog",
+    "image": "comics/comic-17.png",
+    "note": "It's about clouds, and I really love clouds."
+   },
+   {
+    "id": "comic-26",
+    "title": "Dreaming of Paper",
+    "image": "comics/comic-26.png",
+    "note": "It's about birds, and I really love birds."
+   },
+   {
+    "id": "art-20",
+    "title": "My Rainy Bird",
+    "image": "art/art-20.png",
+    "note": "Clouds are my favourite thing to draw."
+   },
+   {
+    "id": "comic-28",
+    "title": "Rain Book",
+    "image": "comics/comic-28.png",
+    "note": "I can't stop thinking about rain."
+   },
+   {
+    "id": "comic-27",
+    "title": "The Best Present",
+    "image": "comics/comic-27.png",
+    "note": "I hung it so I can look at santas every day."
+   },
+   {
+    "id": "art-3",
+    "title": "My Rainbow",
+    "image": "art/art-3.png",
+    "note": "It's about rain, and I really love rain."
+   },
+   {
+    "id": "comic-30",
+    "title": "Dreaming of the New Year",
+    "image": "comics/comic-30.png",
+    "note": "I hung it so I can look at new years every day."
+   },
+   {
+    "id": "art-6",
+    "title": "Moon",
+    "image": "art/art-6.png",
+    "note": "I can't stop thinking about birds."
+   }
+  ]
+ },
+ "outside": {
+  "garden": [
+   {
+    "plant": "sunflower",
+    "stage": "flower"
+   },
+   {
+    "plant": "tomato",
+    "stage": "grown"
+   },
+   {
+    "plant": "catnip",
+    "stage": "flower"
+   },
+   {
+    "plant": "daisy",
+    "stage": "grown"
+   }
+  ]
+ },
+ "places": [
+  {
+   "id": "room",
+   "kind": "room",
+   "name": "My room",
+   "built_by_cat": false,
+   "stage": "done",
+   "progress": 1.0
+  },
+  {
+   "id": "gallery",
+   "kind": "gallery",
+   "name": "My gallery",
+   "built_by_cat": false,
+   "stage": "done",
+   "progress": 1.0
+  },
+  {
+   "id": "outside",
+   "kind": "outside",
+   "name": "Outside",
+   "built_by_cat": false,
+   "stage": "done",
+   "progress": 1.0
+  },
+  {
+   "id": "treehouse",
+   "kind": "treehouse",
+   "name": "The Sydney Acorn",
+   "built_by_cat": true,
+   "stage": "done",
+   "progress": 1.0
+  },
+  {
+   "id": "weather_station",
+   "kind": "weather_station",
+   "name": "The Curious Cloud",
+   "built_by_cat": true,
+   "stage": "done",
+   "progress": 1.0
+  },
+  {
+   "id": "observatory",
+   "kind": "observatory",
+   "name": "The Rainy Day Moon",
+   "built_by_cat": true,
+   "stage": "done",
+   "progress": 1.0
+  },
+  {
+   "id": "library_nook",
+   "kind": "library_nook",
+   "name": "The Water Page",
+   "built_by_cat": true,
+   "stage": "done",
+   "progress": 1.0
+  },
+  {
+   "id": "bug_hotel",
+   "kind": "bug_hotel",
+   "name": "The Windy Burrow",
+   "built_by_cat": true,
+   "stage": "building",
+   "progress": 0.747
+  }
+ ],
+ "murals": [
+  {
+   "place": "room",
+   "wall": "north",
+   "image": "art/art-21.png"
+  },
+  {
+   "place": "observatory",
+   "wall": "north",
+   "image": "art/art-25.png"
+  },
+  {
+   "place": "treehouse",
+   "wall": "north",
+   "image": "art/art-29.png"
+  }
+ ],
+ "spots": [
+  {
+   "place": "room",
+   "name": "the yummy food bowl"
+  },
+  {
+   "place": "room",
+   "name": "the cosy windowsill"
+  },
+  {
+   "place": "room",
+   "name": "the sleepy bed"
+  },
+  {
+   "place": "room",
+   "name": "the reading bookshelf corner"
+  },
+  {
+   "place": "room",
+   "name": "the rainy-day rug"
+  },
+  {
+   "place": "gallery",
+   "name": "the rainy-day gallery bench"
+  },
+  {
+   "place": "observatory",
+   "name": "the thinking chart desk"
+  },
+  {
+   "place": "treehouse",
+   "name": "the cosy hammock"
+  }
+ ],
+ "clock": {
+  "cat_day": 214,
+  "cat_hour": 15.508
+ },
+ "wish_items": [
+  {
+   "id": 1,
+   "thing": "a statue of me",
+   "model": "wishes/statue-of-me.glb",
+   "place": "island",
+   "near": "pond",
+   "scale": 1.6
+  },
+  {
+   "id": 2,
+   "thing": "a tree swing",
+   "model": "wishes/tree-swing.glb",
+   "place": "island",
+   "near": "",
+   "scale": 1.6
+  },
+  {
+   "id": 6,
+   "thing": "a hot-air balloon",
+   "model": "wishes/hot-air-balloon.glb",
+   "place": "island",
+   "near": "",
+   "scale": 1.5
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Sad Star</title>
+<desc>A crayon picture of a star.</desc>
+<defs><filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="478" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency="1.4 0.45" numOctaves="2" seed="485" result="g"/><feColorMatrix in="g" type="luminanceToAlpha" result="ga"/><feComponentTransfer in="ga" result="gm"><feFuncA type="table" tableValues="1 1 0.95 0.60 0.30"/></feComponentTransfer><feComposite in="d" in2="gm" operator="in"/></filter><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2a1a35" stroke-width="1.6" stroke-opacity="0.55"/></pattern></defs>
+<rect x="0" y="0" width="512" height="512" fill="#fbf5e6"/>
+<g filter="url(#crayon)">
+<path d="M254 121C261 132 275 175 284 190C293 204 295 204 307 207C320 209 351 203 361 205C370 206 370 210 363 218C356 226 328 243 319 254C310 264 307 265 309 280C311 294 329 329 331 340C333 351 334 350 322 347C310 343 273 323 259 319C245 315 249 318 237 324C224 330 196 352 186 355C176 358 176 354 177 342C178 330 191 296 192 283C194 269 196 271 185 261C175 251 137 229 129 222C121 215 124 221 137 219C150 217 192 214 207 210C222 205 221 205 227 191C233 177 238 137 243 126C247 114 247 110 254 121Z" fill="#9b8a52" fill-opacity="0.92"/>
+</g>
+</svg>

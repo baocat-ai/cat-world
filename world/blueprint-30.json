@@ -1,0 +1,98 @@
+{
+ "name": "Quiet Cooking House",
+ "parts": [
+  {
+   "colour": "#be6a55",
+   "label": "walls",
+   "material": "brick",
+   "pos": [
+    4.17,
+    0.0,
+    4.0
+   ],
+   "rotation": 0.0,
+   "size": [
+    6.0,
+    3.0,
+    5.0
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#9c785e",
+   "label": "door",
+   "material": "wood",
+   "pos": [
+    4.82,
+    0.0,
+    6.6
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.0,
+    2.0,
+    0.2
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#c7e7f3",
+   "label": "window",
+   "material": "glass",
+   "pos": [
+    3.09,
+    1.1,
+    6.6
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.0,
+    1.0,
+    0.2
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#c7e7f3",
+   "label": "window",
+   "material": "glass",
+   "pos": [
+    6.17,
+    1.1,
+    6.6
+   ],
+   "rotation": 0.0,
+   "size": [
+    1.0,
+    1.0,
+    0.2
+   ],
+   "type": "box"
+  },
+  {
+   "colour": "#9d6354",
+   "label": "roof",
+   "material": "tiles",
+   "pos": [
+    4.17,
+    3.0,
+    4.0
+   ],
+   "rotation": 0.0,
+   "size": [
+    6.6,
+    3.25,
+    5.6
+   ],
+   "type": "pyramid"
+  }
+ ],
+ "schema": 1,
+ "size": [
+  8,
+  8,
+  16
+ ],
+ "structure": "house",
+ "tone": "calm"
+}
